@@ -1,0 +1,753 @@
+partner_id,supplier_id,shipment_ref,sku_id,plant_id,ship_date,quantity_units,unit_price,currency,source_file,source_row
+northwind,SUP01,NW-2600005,S016,P03,2026-11-10,50,13587.71,INR,northwind_shipments.csv,2
+northwind,SUP01,NW-2600012,S015,P02,2026-09-04,73,1938.96,INR,northwind_shipments.csv,3
+northwind,SUP01,NW-2600015,S046,P03,2026-10-28,448,8980.12,INR,northwind_shipments.csv,4
+northwind,SUP01,NW-2600024,S046,P03,2026-11-16,276,9130.26,INR,northwind_shipments.csv,5
+northwind,SUP01,NW-2600032,S008,P03,2026-12-09,213,11317.66,INR,northwind_shipments.csv,6
+northwind,SUP01,NW-2600040,S046,P01,2026-09-29,436,9577.46,INR,northwind_shipments.csv,7
+northwind,SUP01,NW-2600049,S046,P02,2026-11-15,462,9511.97,INR,northwind_shipments.csv,9
+northwind,SUP01,NW-2600056,S016,P02,2026-10-11,48,14215.94,INR,northwind_shipments.csv,10
+northwind,SUP01,NW-2600064,S008,P03,2026-12-08,286,10467.72,INR,northwind_shipments.csv,11
+northwind,SUP01,NW-2600071,S036,P02,2026-09-30,268,10687.8,INR,northwind_shipments.csv,12
+northwind,SUP01,NW-2600080,S039,P02,2026-09-08,88,1527.37,INR,northwind_shipments.csv,13
+northwind,SUP01,NW-2600089,S015,P01,2026-10-09,342,2067.97,INR,northwind_shipments.csv,14
+northwind,SUP01,NW-2600095,S016,P03,2026-10-19,334,15917.52,INR,northwind_shipments.csv,15
+northwind,SUP01,NW-2600099,S046,P03,2026-10-08,51,10198.21,INR,northwind_shipments.csv,16
+northwind,SUP01,NW-2600105,S008,P01,2026-11-19,344,11482.23,INR,northwind_shipments.csv,17
+northwind,SUP01,NW-2600117,S015,P01,2026-09-25,102,2104.28,INR,northwind_shipments.csv,18
+northwind,SUP01,NW-2600120,S015,P01,2026-09-10,342,1914.63,INR,northwind_shipments.csv,19
+northwind,SUP01,NW-2600128,S036,P01,2026-10-27,230,9832.23,INR,northwind_shipments.csv,20
+northwind,SUP01,NW-2600137,S046,P03,2026-09-02,446,10051.36,INR,northwind_shipments.csv,21
+northwind,SUP01,NW-2600144,S015,P01,2026-09-25,97,2142.34,INR,northwind_shipments.csv,22
+northwind,SUP01,NW-2600151,S036,P02,2026-09-22,355,9666.56,INR,northwind_shipments.csv,23
+northwind,SUP01,NW-2600157,S016,P03,2026-09-19,451,12972.33,INR,northwind_shipments.csv,24
+northwind,SUP01,NW-2600162,S036,P01,2026-11-03,202,10524.64,INR,northwind_shipments.csv,25
+northwind,SUP01,NW-2600168,S039,P02,2026-10-26,313,1411.88,INR,northwind_shipments.csv,26
+northwind,SUP01,NW-2600177,S008,P01,2026-11-03,361,10546.4,INR,northwind_shipments.csv,27
+northwind,SUP01,NW-2600195,S015,P02,2026-09-21,222,2065.03,INR,northwind_shipments.csv,29
+northwind,SUP01,NW-2600198,S046,P02,2026-12-14,444,9536.53,INR,northwind_shipments.csv,30
+northwind,SUP01,NW-2600209,S015,P03,2026-10-18,26,1813.56,INR,northwind_shipments.csv,31
+northwind,SUP01,NW-2600211,S008,P03,2026-11-24,179,9931.5,INR,northwind_shipments.csv,32
+northwind,SUP01,NW-2600221,S039,P02,2026-12-08,233,1538.53,INR,northwind_shipments.csv,33
+northwind,SUP01,NW-2600225,S015,P03,2026-12-12,106,1973.28,INR,northwind_shipments.csv,34
+northwind,SUP01,NW-2600233,S008,P03,2026-09-13,264,10459.25,INR,northwind_shipments.csv,35
+northwind,SUP01,NW-2600239,S046,P03,2026-10-20,449,9628.76,INR,northwind_shipments.csv,36
+northwind,SUP01,NW-2600247,S046,P02,2026-10-02,319,9595.35,INR,northwind_shipments.csv,37
+northwind,SUP01,NW-2600254,S036,P01,2026-11-23,364,10259.06,INR,northwind_shipments.csv,38
+northwind,SUP01,NW-2600259,S036,P03,2026-12-07,296,9257.37,INR,northwind_shipments.csv,39
+northwind,SUP01,NW-2600268,S016,P02,2026-09-14,184,13725.41,INR,northwind_shipments.csv,40
+northwind,SUP01,NW-2600279,S046,P02,2026-10-27,159,8833.75,INR,northwind_shipments.csv,41
+northwind,SUP01,NW-2600288,S008,P02,2026-11-07,388,11065.14,INR,northwind_shipments.csv,43
+northwind,SUP01,NW-2600298,S016,P01,2026-12-13,122,13294.43,INR,northwind_shipments.csv,44
+northwind,SUP01,NW-2600311,S046,P02,2026-09-20,169,10166.54,INR,northwind_shipments.csv,46
+northwind,SUP01,NW-2600321,S015,P03,2026-11-29,116,1860.22,INR,northwind_shipments.csv,47
+northwind,SUP01,NW-2600333,S039,P02,2026-10-31,311,1400.65,INR,northwind_shipments.csv,49
+northwind,SUP01,NW-2600342,S015,P01,2026-09-22,274,2084.12,INR,northwind_shipments.csv,50
+northwind,SUP01,NW-2600343,S039,P03,2026-09-17,458,1710.64,INR,northwind_shipments.csv,51
+northwind,SUP01,NW-2600354,S008,P03,2026-10-08,342,11885.22,INR,northwind_shipments.csv,52
+northwind,SUP01,NW-2600362,S036,P01,2026-09-22,182,10625.96,INR,northwind_shipments.csv,53
+northwind,SUP01,NW-2600364,S036,P01,2026-11-13,84,10521.58,INR,northwind_shipments.csv,54
+northwind,SUP01,NW-2600374,S016,P01,2026-10-09,86,13082.28,INR,northwind_shipments.csv,55
+northwind,SUP01,NW-2600389,S016,P03,2026-10-08,412,16486.62,INR,northwind_shipments.csv,57
+northwind,SUP01,NW-2600396,S039,P01,2026-09-28,468,1579.06,INR,northwind_shipments.csv,58
+northwind,SUP01,NW-2600403,S036,P02,2026-10-04,307,9922.17,INR,northwind_shipments.csv,59
+northwind,SUP01,NW-2600406,S036,P03,2026-09-01,134,10421.52,INR,northwind_shipments.csv,60
+northwind,SUP01,NW-2600421,S015,P02,2026-11-24,195,2157.37,INR,northwind_shipments.csv,62
+northwind,SUP01,NW-2600432,S039,P02,2026-12-04,397,1479.97,INR,northwind_shipments.csv,63
+northwind,SUP01,NW-2600440,S046,P03,2026-09-06,9,9361.29,INR,northwind_shipments.csv,64
+northwind,SUP01,NW-2600441,S015,P02,2026-09-06,374,2171.7,INR,northwind_shipments.csv,65
+northwind,SUP01,NW-2600452,S039,P01,2026-09-08,339,1494.23,INR,northwind_shipments.csv,66
+northwind,SUP01,NW-2600458,S046,P02,2026-11-13,359,10110.27,INR,northwind_shipments.csv,67
+northwind,SUP01,NW-2600471,S008,P01,2026-09-22,339,9585.87,INR,northwind_shipments.csv,69
+northwind,SUP01,NW-2600481,S008,P03,2026-11-21,436,11294.73,INR,northwind_shipments.csv,70
+northwind,SUP01,NW-2600486,S036,P02,2026-09-16,75,9370.08,INR,northwind_shipments.csv,71
+northwind,SUP01,NW-2600491,S008,P01,2026-09-08,354,11344.67,INR,northwind_shipments.csv,72
+northwind,SUP01,NW-2600500,S016,P03,2026-11-05,470,15688.16,INR,northwind_shipments.csv,73
+northwind,SUP01,NW-2600506,S008,P01,2026-09-11,123,10164.41,INR,northwind_shipments.csv,74
+northwind,SUP01,NW-2600515,S046,P01,2026-12-04,125,9757.96,INR,northwind_shipments.csv,75
+northwind,SUP01,NW-2600524,S008,P01,2026-10-03,472,11193.39,INR,northwind_shipments.csv,76
+northwind,SUP01,NW-2600525,S036,P02,2026-09-20,345,10172.87,INR,northwind_shipments.csv,77
+northwind,SUP01,NW-2600542,S016,P03,2026-09-27,159,13435.85,INR,northwind_shipments.csv,79
+northwind,SUP01,NW-2600550,S016,P02,2026-10-13,428,16132.16,INR,northwind_shipments.csv,80
+northwind,SUP01,NW-2600559,S036,P01,2026-11-11,113,8988.41,INR,northwind_shipments.csv,81
+northwind,SUP01,NW-2600566,S008,P02,2026-10-30,229,11006.36,INR,northwind_shipments.csv,82
+northwind,SUP01,NW-2600571,S016,P03,2026-09-09,23,16370.54,INR,northwind_shipments.csv,83
+northwind,SUP01,NW-2600580,S036,P03,2026-09-02,196,8684.19,INR,northwind_shipments.csv,84
+northwind,SUP01,NW-2600584,S036,P02,2026-11-17,476,9014.22,INR,northwind_shipments.csv,85
+northwind,SUP01,NW-2600593,S008,P03,2026-10-06,103,10900.71,INR,northwind_shipments.csv,86
+northwind,SUP01,NW-2600595,S046,P01,2026-12-11,439,8086.24,INR,northwind_shipments.csv,87
+northwind,SUP01,NW-2600602,S046,P03,2026-11-22,339,8522.72,INR,northwind_shipments.csv,88
+northwind,SUP01,NW-2600614,S046,P03,2026-10-02,128,9103.04,INR,northwind_shipments.csv,89
+northwind,SUP01,NW-2600620,S008,P02,2026-11-03,133,10779.21,INR,northwind_shipments.csv,90
+northwind,SUP01,NW-2600625,S046,P01,2026-10-28,328,9141.98,INR,northwind_shipments.csv,91
+northwind,SUP01,NW-2600640,S046,P01,2026-11-29,273,8287.93,INR,northwind_shipments.csv,93
+northwind,SUP01,NW-2600646,S046,P03,2026-09-02,426,9757.17,INR,northwind_shipments.csv,94
+northwind,SUP01,NW-2600658,S036,P02,2026-10-08,231,10569.62,INR,northwind_shipments.csv,96
+northwind,SUP01,NW-2600670,S008,P01,2026-10-13,426,11077.76,INR,northwind_shipments.csv,97
+northwind,SUP01,NW-2600673,S016,P02,2026-10-11,95,14225.88,INR,northwind_shipments.csv,98
+northwind,SUP01,NW-2600692,S046,P01,2026-10-16,245,9467.29,INR,northwind_shipments.csv,100
+northwind,SUP01,NW-2600697,S016,P03,2026-10-04,406,15369.79,INR,northwind_shipments.csv,101
+northwind,SUP01,NW-2600705,S008,P03,2026-10-29,223,10704.95,INR,northwind_shipments.csv,102
+northwind,SUP01,NW-2600712,S008,P03,2026-09-14,284,10093.12,INR,northwind_shipments.csv,103
+northwind,SUP01,NW-2600716,S008,P03,2026-09-06,433,11406.93,INR,northwind_shipments.csv,104
+northwind,SUP01,NW-2600721,S039,P02,2026-10-02,120,1688.5,INR,northwind_shipments.csv,105
+northwind,SUP01,NW-2600729,S046,P03,2026-10-15,214,8494.67,INR,northwind_shipments.csv,106
+northwind,SUP01,NW-2600737,S015,P01,2026-10-25,76,2169.76,INR,northwind_shipments.csv,107
+northwind,SUP01,NW-2600748,S016,P02,2026-11-20,439,15615.12,INR,northwind_shipments.csv,108
+northwind,SUP01,NW-2600759,S015,P03,2026-10-04,181,1979.7,INR,northwind_shipments.csv,110
+northwind,SUP01,NW-2600771,S036,P01,2026-10-05,404,9457.01,INR,northwind_shipments.csv,112
+northwind,SUP01,NW-2600778,S016,P03,2026-11-21,457,13581.79,INR,northwind_shipments.csv,113
+northwind,SUP01,NW-2600787,S039,P02,2026-10-25,155,1484.31,INR,northwind_shipments.csv,114
+northwind,SUP01,NW-2600799,S015,P01,2026-09-12,376,1895.45,INR,northwind_shipments.csv,116
+northwind,SUP01,NW-2600809,S008,P01,2026-12-12,387,11561.48,INR,northwind_shipments.csv,117
+northwind,SUP01,NW-2600814,S008,P02,2026-09-08,60,10753.55,INR,northwind_shipments.csv,118
+northwind,SUP01,NW-2600819,S016,P01,2026-11-26,114,15472.81,INR,northwind_shipments.csv,119
+northwind,SUP01,NW-2600826,S015,P01,2026-12-13,238,2063.14,INR,northwind_shipments.csv,120
+northwind,SUP01,NW-2600839,S016,P01,2026-09-16,184,15527.84,INR,northwind_shipments.csv,121
+northwind,SUP01,NW-2600853,S039,P01,2026-10-06,468,1452.94,INR,northwind_shipments.csv,123
+northwind,SUP01,NW-2600857,S039,P02,2026-10-12,440,1626.57,INR,northwind_shipments.csv,124
+northwind,SUP01,NW-2600865,S008,P02,2026-10-22,93,10800.58,INR,northwind_shipments.csv,125
+northwind,SUP01,NW-2600874,S008,P02,2026-11-18,21,10234.14,INR,northwind_shipments.csv,126
+northwind,SUP01,NW-2600878,S046,P02,2026-09-29,231,9265.93,INR,northwind_shipments.csv,127
+northwind,SUP01,NW-2600885,S039,P01,2026-12-04,425,1636.9,INR,northwind_shipments.csv,128
+northwind,SUP01,NW-2600894,S046,P01,2026-11-24,351,8534.56,INR,northwind_shipments.csv,129
+northwind,SUP01,NW-2600898,S008,P03,2026-10-27,89,11632.42,INR,northwind_shipments.csv,130
+northwind,SUP01,NW-2600916,S039,P02,2026-11-10,279,1367.72,INR,northwind_shipments.csv,132
+northwind,SUP01,NW-2600927,S046,P01,2026-11-23,140,9400.43,INR,northwind_shipments.csv,134
+northwind,SUP01,NW-2600936,S036,P03,2026-10-22,392,9991.94,INR,northwind_shipments.csv,135
+northwind,SUP01,NW-2600941,S039,P01,2026-11-13,422,1507.71,INR,northwind_shipments.csv,136
+northwind,SUP01,NW-2600960,S039,P02,2026-10-26,367,1460.15,INR,northwind_shipments.csv,139
+northwind,SUP01,NW-2600967,S039,P03,2026-10-19,223,1633.19,INR,northwind_shipments.csv,140
+northwind,SUP01,NW-2600978,S046,P03,2026-10-08,442,9270.27,INR,northwind_shipments.csv,141
+northwind,SUP01,NW-2600981,S016,P03,2026-11-17,335,13252.83,INR,northwind_shipments.csv,142
+northwind,SUP01,NW-2600989,S039,P02,2026-09-12,106,1376.38,INR,northwind_shipments.csv,143
+northwind,SUP01,NW-2600997,S036,P01,2026-10-02,449,10404.31,INR,northwind_shipments.csv,144
+northwind,SUP01,NW-2601004,S015,P02,2026-09-28,115,2218.14,INR,northwind_shipments.csv,145
+northwind,SUP01,NW-2601012,S036,P01,2026-10-29,387,8861.97,INR,northwind_shipments.csv,146
+northwind,SUP01,NW-2601022,S008,P03,2026-12-04,153,11852.79,INR,northwind_shipments.csv,148
+northwind,SUP01,NW-2601035,S036,P01,2026-10-29,261,9353.41,INR,northwind_shipments.csv,149
+northwind,SUP01,NW-2601039,S039,P01,2026-09-22,83,1693.54,INR,northwind_shipments.csv,150
+northwind,SUP01,NW-2601049,S016,P03,2026-09-27,357,14915.39,INR,northwind_shipments.csv,151
+northwind,SUP01,NW-2601053,S039,P01,2026-09-14,373,1630.55,INR,northwind_shipments.csv,152
+northwind,SUP01,NW-2601062,S046,P02,2026-11-30,153,8143.7,INR,northwind_shipments.csv,153
+northwind,SUP01,NW-2601064,S046,P01,2026-11-26,206,8815.1,INR,northwind_shipments.csv,154
+northwind,SUP01,NW-2601072,S046,P02,2026-10-04,86,8203.46,INR,northwind_shipments.csv,155
+northwind,SUP01,NW-2601079,S046,P01,2026-11-16,13,8117.2,INR,northwind_shipments.csv,156
+northwind,SUP01,NW-2601085,S039,P01,2026-10-15,21,1354.83,INR,northwind_shipments.csv,157
+northwind,SUP01,NW-2601096,S015,P03,2026-10-01,75,2188.59,INR,northwind_shipments.csv,158
+northwind,SUP01,NW-2601103,S015,P03,2026-10-26,108,1980.16,INR,northwind_shipments.csv,159
+northwind,SUP01,NW-2601109,S016,P02,2026-11-05,414,15271.84,INR,northwind_shipments.csv,160
+northwind,SUP01,NW-2601119,S046,P02,2026-12-05,188,9497.92,INR,northwind_shipments.csv,161
+northwind,SUP01,NW-2601120,S036,P01,2026-11-01,290,10494.29,INR,northwind_shipments.csv,162
+northwind,SUP01,NW-2601127,S015,P02,2026-11-06,149,1873.84,INR,northwind_shipments.csv,163
+northwind,SUP01,NW-2601136,S046,P01,2026-12-09,59,8164.49,INR,northwind_shipments.csv,164
+northwind,SUP01,NW-2601148,S016,P01,2026-09-08,151,15377.19,INR,northwind_shipments.csv,166
+northwind,SUP01,NW-2601155,S036,P03,2026-11-27,268,9494.92,INR,northwind_shipments.csv,167
+northwind,SUP01,NW-2601165,S039,P01,2026-10-22,43,1516.16,INR,northwind_shipments.csv,168
+northwind,SUP01,NW-2601171,S016,P03,2026-09-17,205,14918.56,INR,northwind_shipments.csv,169
+northwind,SUP01,NW-2601177,S036,P01,2026-09-04,253,10114.18,INR,northwind_shipments.csv,170
+northwind,SUP01,NW-2601186,S015,P03,2026-11-02,241,2027.6,INR,northwind_shipments.csv,171
+northwind,SUP01,NW-2601195,S039,P02,2026-09-30,64,1616.23,INR,northwind_shipments.csv,172
+northwind,SUP01,NW-2601198,S036,P02,2026-11-01,83,9320.39,INR,northwind_shipments.csv,173
+northwind,SUP01,NW-2601224,S016,P03,2026-09-03,177,14053.24,INR,northwind_shipments.csv,176
+northwind,SUP01,NW-2601236,S046,P03,2026-10-19,30,8391.69,INR,northwind_shipments.csv,178
+northwind,SUP01,NW-2601243,S015,P03,2026-09-10,408,2102.09,INR,northwind_shipments.csv,179
+northwind,SUP01,NW-2601259,S016,P02,2026-10-22,406,14384.12,INR,northwind_shipments.csv,181
+northwind,SUP01,NW-2601263,S036,P02,2026-09-24,74,10881.54,INR,northwind_shipments.csv,182
+northwind,SUP01,NW-2601272,S036,P02,2026-12-14,221,9365.42,INR,northwind_shipments.csv,183
+northwind,SUP01,NW-2601277,S016,P03,2026-09-20,45,15969.87,INR,northwind_shipments.csv,184
+northwind,SUP01,NW-2601287,S016,P01,2026-10-02,386,15254.5,INR,northwind_shipments.csv,185
+northwind,SUP01,NW-2601290,S046,P01,2026-11-19,418,8562.52,INR,northwind_shipments.csv,186
+northwind,SUP01,NW-2601296,S015,P03,2026-12-07,209,2080.23,INR,northwind_shipments.csv,187
+northwind,SUP01,NW-2601310,S008,P01,2026-09-07,285,10281.34,INR,northwind_shipments.csv,189
+northwind,SUP01,NW-2601321,S008,P01,2026-11-26,100,9485.49,INR,northwind_shipments.csv,190
+northwind,SUP01,NW-2601325,S016,P02,2026-10-20,288,15495.63,INR,northwind_shipments.csv,191
+northwind,SUP01,NW-2601332,S039,P01,2026-10-19,299,1366.14,INR,northwind_shipments.csv,192
+northwind,SUP01,NW-2601337,S036,P01,2026-12-11,170,9869.67,INR,northwind_shipments.csv,193
+northwind,SUP01,NW-2601345,S046,P01,2026-11-17,366,9456.24,INR,northwind_shipments.csv,194
+northwind,SUP01,NW-2601353,S036,P02,2026-11-12,180,10578.13,INR,northwind_shipments.csv,195
+northwind,SUP01,NW-2601359,S036,P02,2026-09-27,334,10120.59,INR,northwind_shipments.csv,196
+northwind,SUP01,NW-2601370,S016,P01,2026-09-17,465,15733.45,INR,northwind_shipments.csv,197
+northwind,SUP01,NW-2601380,S015,P03,2026-09-26,257,2211.96,INR,northwind_shipments.csv,199
+northwind,SUP01,NW-2601389,S046,P03,2026-12-07,129,9095.04,INR,northwind_shipments.csv,200
+northwind,SUP01,NW-2601399,S036,P03,2026-11-11,458,8961.4,INR,northwind_shipments.csv,201
+northwind,SUP01,NW-2601400,S008,P01,2026-11-11,219,9616.94,INR,northwind_shipments.csv,202
+northwind,SUP01,NW-2601411,S039,P03,2026-10-13,358,1651.65,INR,northwind_shipments.csv,203
+northwind,SUP01,NW-2601415,S039,P03,2026-12-04,85,1541.94,INR,northwind_shipments.csv,204
+northwind,SUP01,NW-2601422,S046,P02,2026-10-03,408,9667.54,INR,northwind_shipments.csv,205
+northwind,SUP01,NW-2601432,S036,P01,2026-09-22,136,10748.11,INR,northwind_shipments.csv,206
+northwind,SUP01,NW-2601438,S016,P02,2026-11-05,379,14047.9,INR,northwind_shipments.csv,207
+northwind,SUP01,NW-2601443,S039,P02,2026-10-21,284,1506.27,INR,northwind_shipments.csv,208
+northwind,SUP01,NW-2601453,S008,P01,2026-12-01,285,11595.71,INR,northwind_shipments.csv,209
+northwind,SUP01,NW-2601467,S039,P02,2026-11-03,287,1574.82,INR,northwind_shipments.csv,211
+northwind,SUP01,NW-2601476,S036,P01,2026-10-28,113,10085.72,INR,northwind_shipments.csv,212
+northwind,SUP01,NW-2601478,S046,P03,2026-11-29,5,8833.68,INR,northwind_shipments.csv,213
+northwind,SUP01,NW-2601484,S008,P02,2026-10-03,81,9881.25,INR,northwind_shipments.csv,214
+northwind,SUP01,NW-2601496,S039,P03,2026-11-04,471,1637.59,INR,northwind_shipments.csv,215
+northwind,SUP01,NW-2601502,S008,P01,2026-09-12,432,10375.48,INR,northwind_shipments.csv,216
+northwind,SUP01,NW-2601509,S015,P01,2026-09-10,453,1954.42,INR,northwind_shipments.csv,217
+northwind,SUP01,NW-2601524,S008,P01,2026-10-07,252,9695.24,INR,northwind_shipments.csv,219
+northwind,SUP01,NW-2601526,S036,P01,2026-09-07,102,8742.6,INR,northwind_shipments.csv,220
+northwind,SUP01,NW-2601537,S016,P01,2026-10-26,303,16372.16,INR,northwind_shipments.csv,221
+rheinwerk,SUP02,RW-2600004,S009,P03,2026-09-05,23,7573.19,INR,rheinwerk_lieferungen.csv,2
+rheinwerk,SUP02,RW-2600011,S009,P01,2026-11-19,476,6859.96,INR,rheinwerk_lieferungen.csv,3
+rheinwerk,SUP02,RW-2600016,S009,P01,2026-11-27,252,7228.78,INR,rheinwerk_lieferungen.csv,4
+rheinwerk,SUP02,RW-2600022,S023,P01,2026-10-10,257,6376.36,INR,rheinwerk_lieferungen.csv,5
+rheinwerk,SUP02,RW-2600032,S023,P01,2026-10-30,146,7427.82,INR,rheinwerk_lieferungen.csv,6
+rheinwerk,SUP02,RW-2600036,S042,P02,2026-09-29,450,7445.7,INR,rheinwerk_lieferungen.csv,7
+rheinwerk,SUP02,RW-2600043,S042,P02,2026-09-27,74,6974.33,INR,rheinwerk_lieferungen.csv,8
+rheinwerk,SUP02,RW-2600052,S042,P02,2026-11-08,321,7902.19,INR,rheinwerk_lieferungen.csv,9
+rheinwerk,SUP02,RW-2600058,S023,P01,2026-11-09,252,6962.87,INR,rheinwerk_lieferungen.csv,10
+rheinwerk,SUP02,RW-2600064,S023,P02,2026-10-09,347,7192.37,INR,rheinwerk_lieferungen.csv,11
+rheinwerk,SUP02,RW-2600070,S023,P01,2026-10-09,421,6529.38,INR,rheinwerk_lieferungen.csv,12
+rheinwerk,SUP02,RW-2600079,S023,P03,2026-09-16,152,7320.23,INR,rheinwerk_lieferungen.csv,13
+rheinwerk,SUP02,RW-2600088,S009,P01,2026-10-30,16,7062.66,INR,rheinwerk_lieferungen.csv,14
+rheinwerk,SUP02,RW-2600091,S009,P02,2026-12-07,13,7499.01,INR,rheinwerk_lieferungen.csv,15
+rheinwerk,SUP02,RW-2600100,S042,P01,2026-11-02,98,7217.12,INR,rheinwerk_lieferungen.csv,16
+rheinwerk,SUP02,RW-2600106,S009,P01,2026-09-25,153,6946.07,INR,rheinwerk_lieferungen.csv,17
+rheinwerk,SUP02,RW-2600114,S023,P03,2026-10-28,416,6545.33,INR,rheinwerk_lieferungen.csv,18
+rheinwerk,SUP02,RW-2600123,S023,P03,2026-10-25,18,7752.39,INR,rheinwerk_lieferungen.csv,19
+rheinwerk,SUP02,RW-2600130,S042,P02,2026-09-05,308,8165.96,INR,rheinwerk_lieferungen.csv,20
+rheinwerk,SUP02,RW-2600133,S023,P03,2026-12-09,20,7417.73,INR,rheinwerk_lieferungen.csv,21
+rheinwerk,SUP02,RW-2600143,S042,P01,2026-10-17,108,7653.79,INR,rheinwerk_lieferungen.csv,22
+rheinwerk,SUP02,RW-2600153,S023,P01,2026-10-01,10,6504.34,INR,rheinwerk_lieferungen.csv,23
+rheinwerk,SUP02,RW-2600157,S042,P03,2026-10-04,347,7546.89,INR,rheinwerk_lieferungen.csv,24
+rheinwerk,SUP02,RW-2600164,S009,P03,2026-10-06,193,6450.55,INR,rheinwerk_lieferungen.csv,25
+rheinwerk,SUP02,RW-2600171,S042,P02,2026-09-25,416,7302.98,INR,rheinwerk_lieferungen.csv,26
+rheinwerk,SUP02,RW-2600177,S023,P01,2026-11-15,156,7000.4,INR,rheinwerk_lieferungen.csv,27
+rheinwerk,SUP02,RW-2600185,S009,P01,2026-11-28,365,7325.06,INR,rheinwerk_lieferungen.csv,28
+rheinwerk,SUP02,RW-2600193,S042,P02,2026-11-24,443,8121.82,INR,rheinwerk_lieferungen.csv,29
+rheinwerk,SUP02,RW-2600198,S023,P01,2026-10-03,126,7536.09,INR,rheinwerk_lieferungen.csv,30
+rheinwerk,SUP02,RW-2600211,S023,P03,2026-09-22,106,7462.79,INR,rheinwerk_lieferungen.csv,32
+rheinwerk,SUP02,RW-2600220,S042,P03,2026-09-01,234,7909.0,INR,rheinwerk_lieferungen.csv,33
+rheinwerk,SUP02,RW-2600232,S009,P01,2026-10-23,402,7709.58,INR,rheinwerk_lieferungen.csv,35
+rheinwerk,SUP02,RW-2600241,S023,P02,2026-10-28,262,7142.85,INR,rheinwerk_lieferungen.csv,36
+rheinwerk,SUP02,RW-2600245,S023,P03,2026-09-10,144,7343.65,INR,rheinwerk_lieferungen.csv,37
+rheinwerk,SUP02,RW-2600259,S042,P03,2026-11-24,154,6776.92,INR,rheinwerk_lieferungen.csv,39
+rheinwerk,SUP02,RW-2600267,S023,P03,2026-09-24,328,7232.47,INR,rheinwerk_lieferungen.csv,40
+rheinwerk,SUP02,RW-2600279,S023,P01,2026-09-27,263,7512.55,INR,rheinwerk_lieferungen.csv,41
+rheinwerk,SUP02,RW-2600280,S009,P02,2026-10-01,333,6801.71,INR,rheinwerk_lieferungen.csv,42
+rheinwerk,SUP02,RW-2600287,S009,P02,2026-12-13,85,7702.22,INR,rheinwerk_lieferungen.csv,43
+rheinwerk,SUP02,RW-2600297,S009,P02,2026-12-14,391,7284.4,INR,rheinwerk_lieferungen.csv,44
+rheinwerk,SUP02,RW-2600306,S023,P02,2026-10-17,94,7304.1,INR,rheinwerk_lieferungen.csv,45
+rheinwerk,SUP02,RW-2600311,S009,P01,2026-10-13,426,7537.72,INR,rheinwerk_lieferungen.csv,46
+rheinwerk,SUP02,RW-2600319,S042,P02,2026-11-05,133,8281.78,INR,rheinwerk_lieferungen.csv,47
+rheinwerk,SUP02,RW-2600325,S023,P02,2026-10-03,75,6373.61,INR,rheinwerk_lieferungen.csv,48
+rheinwerk,SUP02,RW-2600335,S042,P02,2026-09-24,322,7078.01,INR,rheinwerk_lieferungen.csv,49
+rheinwerk,SUP02,RW-2600337,S009,P02,2026-10-08,76,7309.91,INR,rheinwerk_lieferungen.csv,50
+rheinwerk,SUP02,RW-2600347,S023,P03,2026-09-14,94,6787.58,INR,rheinwerk_lieferungen.csv,51
+rheinwerk,SUP02,RW-2600355,S042,P02,2026-09-28,288,7875.95,INR,rheinwerk_lieferungen.csv,52
+rheinwerk,SUP02,RW-2600360,S023,P03,2026-12-02,2,6501.6,INR,rheinwerk_lieferungen.csv,53
+rheinwerk,SUP02,RW-2600368,S042,P02,2026-11-01,350,8524.84,INR,rheinwerk_lieferungen.csv,54
+rheinwerk,SUP02,RW-2600374,S009,P01,2026-11-27,367,7407.14,INR,rheinwerk_lieferungen.csv,55
+rheinwerk,SUP02,RW-2600379,S023,P02,2026-12-03,170,7009.45,INR,rheinwerk_lieferungen.csv,56
+rheinwerk,SUP02,RW-2600385,S009,P01,2026-12-06,33,6333.54,INR,rheinwerk_lieferungen.csv,57
+rheinwerk,SUP02,RW-2600393,S042,P02,2026-09-19,24,7259.53,INR,rheinwerk_lieferungen.csv,58
+rheinwerk,SUP02,RW-2600405,S042,P02,2026-09-26,296,6921.08,INR,rheinwerk_lieferungen.csv,59
+rheinwerk,SUP02,RW-2600409,S009,P01,2026-09-27,87,6884.77,INR,rheinwerk_lieferungen.csv,60
+rheinwerk,SUP02,RW-2600419,S023,P03,2026-09-08,107,7738.98,INR,rheinwerk_lieferungen.csv,61
+rheinwerk,SUP02,RW-2600420,S009,P03,2026-11-04,57,7233.9,INR,rheinwerk_lieferungen.csv,62
+rheinwerk,SUP02,RW-2600429,S023,P03,2026-09-07,389,7757.25,INR,rheinwerk_lieferungen.csv,63
+rheinwerk,SUP02,RW-2600435,S023,P02,2026-09-05,33,7823.16,INR,rheinwerk_lieferungen.csv,64
+rheinwerk,SUP02,RW-2600447,S023,P03,2026-10-06,238,7198.81,INR,rheinwerk_lieferungen.csv,65
+rheinwerk,SUP02,RW-2600460,S042,P02,2026-11-09,56,6910.46,INR,rheinwerk_lieferungen.csv,67
+rheinwerk,SUP02,RW-2600467,S023,P03,2026-12-12,191,7723.78,INR,rheinwerk_lieferungen.csv,68
+rheinwerk,SUP02,RW-2600471,S009,P02,2026-11-19,149,6409.21,INR,rheinwerk_lieferungen.csv,69
+rheinwerk,SUP02,RW-2600486,S042,P01,2026-10-09,314,7074.18,INR,rheinwerk_lieferungen.csv,71
+rheinwerk,SUP02,RW-2600496,S009,P02,2026-12-01,387,7535.07,INR,rheinwerk_lieferungen.csv,72
+rheinwerk,SUP02,RW-2600505,S009,P01,2026-11-08,202,6769.43,INR,rheinwerk_lieferungen.csv,74
+rheinwerk,SUP02,RW-2600514,S042,P03,2026-11-23,113,7929.58,INR,rheinwerk_lieferungen.csv,75
+rheinwerk,SUP02,RW-2600522,S042,P02,2026-09-02,101,8181.36,INR,rheinwerk_lieferungen.csv,76
+rheinwerk,SUP02,RW-2600531,S009,P02,2026-11-11,75,6398.16,INR,rheinwerk_lieferungen.csv,77
+rheinwerk,SUP02,RW-2600534,S009,P03,2026-11-07,390,6848.44,INR,rheinwerk_lieferungen.csv,78
+rheinwerk,SUP02,RW-2600542,S042,P01,2026-09-11,366,7489.19,INR,rheinwerk_lieferungen.csv,79
+rheinwerk,SUP02,RW-2600550,S023,P03,2026-11-01,202,7103.27,INR,rheinwerk_lieferungen.csv,80
+rheinwerk,SUP02,RW-2600563,S042,P02,2026-11-17,182,6945.58,INR,rheinwerk_lieferungen.csv,82
+rheinwerk,SUP02,RW-2600570,S023,P02,2026-11-05,273,7602.63,INR,rheinwerk_lieferungen.csv,83
+rheinwerk,SUP02,RW-2600579,S009,P01,2026-09-04,22,7450.47,INR,rheinwerk_lieferungen.csv,84
+rheinwerk,SUP02,RW-2600586,S042,P01,2026-09-05,14,7768.13,INR,rheinwerk_lieferungen.csv,85
+rheinwerk,SUP02,RW-2600592,S023,P02,2026-09-12,350,7182.05,INR,rheinwerk_lieferungen.csv,86
+rheinwerk,SUP02,RW-2600599,S023,P01,2026-11-13,20,6572.16,INR,rheinwerk_lieferungen.csv,87
+rheinwerk,SUP02,RW-2600608,S023,P02,2026-10-11,340,7163.36,INR,rheinwerk_lieferungen.csv,88
+rheinwerk,SUP02,RW-2600613,S042,P01,2026-09-13,434,7000.93,INR,rheinwerk_lieferungen.csv,89
+rheinwerk,SUP02,RW-2600618,S023,P03,2026-10-20,445,7558.54,INR,rheinwerk_lieferungen.csv,90
+rheinwerk,SUP02,RW-2600628,S042,P02,2026-10-12,141,6950.47,INR,rheinwerk_lieferungen.csv,91
+rheinwerk,SUP02,RW-2600631,S009,P03,2026-12-13,129,6385.85,INR,rheinwerk_lieferungen.csv,92
+rheinwerk,SUP02,RW-2600645,S042,P01,2026-09-19,69,7764.99,INR,rheinwerk_lieferungen.csv,94
+rheinwerk,SUP02,RW-2600651,S042,P03,2026-09-30,334,8135.65,INR,rheinwerk_lieferungen.csv,95
+rheinwerk,SUP02,RW-2600661,S009,P02,2026-12-09,267,7040.17,INR,rheinwerk_lieferungen.csv,96
+rheinwerk,SUP02,RW-2600668,S009,P01,2026-09-23,42,6603.19,INR,rheinwerk_lieferungen.csv,97
+rheinwerk,SUP02,RW-2600675,S023,P01,2026-10-17,445,7522.14,INR,rheinwerk_lieferungen.csv,98
+rheinwerk,SUP02,RW-2600679,S042,P03,2026-10-05,62,8305.39,INR,rheinwerk_lieferungen.csv,99
+rheinwerk,SUP02,RW-2600690,S023,P01,2026-11-25,79,7710.55,INR,rheinwerk_lieferungen.csv,100
+rheinwerk,SUP02,RW-2600697,S009,P02,2026-11-09,1,6883.19,INR,rheinwerk_lieferungen.csv,101
+rheinwerk,SUP02,RW-2600705,S023,P03,2026-10-25,405,6745.88,INR,rheinwerk_lieferungen.csv,102
+rheinwerk,SUP02,RW-2600710,S023,P02,2026-12-06,118,6545.2,INR,rheinwerk_lieferungen.csv,103
+rheinwerk,SUP02,RW-2600720,S023,P03,2026-09-05,475,7508.29,INR,rheinwerk_lieferungen.csv,104
+rheinwerk,SUP02,RW-2600724,S042,P03,2026-09-02,331,7646.97,INR,rheinwerk_lieferungen.csv,105
+rheinwerk,SUP02,RW-2600735,S042,P03,2026-12-01,478,8612.74,INR,rheinwerk_lieferungen.csv,107
+rheinwerk,SUP02,RW-2600742,S042,P02,2026-09-19,131,7538.7,INR,rheinwerk_lieferungen.csv,108
+rheinwerk,SUP02,RW-2600751,S023,P02,2026-09-08,173,6751.58,INR,rheinwerk_lieferungen.csv,109
+rheinwerk,SUP02,RW-2600760,S009,P01,2026-12-14,12,7642.16,INR,rheinwerk_lieferungen.csv,110
+rheinwerk,SUP02,RW-2600768,S009,P03,2026-12-13,329,6207.53,INR,rheinwerk_lieferungen.csv,111
+rheinwerk,SUP02,RW-2600771,S009,P02,2026-10-19,222,7681.95,INR,rheinwerk_lieferungen.csv,112
+rheinwerk,SUP02,RW-2600778,S023,P03,2026-10-05,281,7091.0,INR,rheinwerk_lieferungen.csv,113
+rheinwerk,SUP02,RW-2600787,S023,P03,2026-11-29,171,6368.66,INR,rheinwerk_lieferungen.csv,114
+rheinwerk,SUP02,RW-2600795,S042,P03,2026-11-19,52,7879.91,INR,rheinwerk_lieferungen.csv,115
+rheinwerk,SUP02,RW-2600800,S023,P03,2026-10-28,261,7177.3,INR,rheinwerk_lieferungen.csv,116
+rheinwerk,SUP02,RW-2600811,S042,P01,2026-11-03,253,7114.55,INR,rheinwerk_lieferungen.csv,117
+rheinwerk,SUP02,RW-2600818,S009,P01,2026-09-09,106,6973.81,INR,rheinwerk_lieferungen.csv,118
+rheinwerk,SUP02,RW-2600824,S023,P01,2026-09-06,205,6792.94,INR,rheinwerk_lieferungen.csv,119
+rheinwerk,SUP02,RW-2600831,S009,P01,2026-11-03,80,6278.28,INR,rheinwerk_lieferungen.csv,120
+rheinwerk,SUP02,RW-2600835,S023,P01,2026-12-13,194,6238.51,INR,rheinwerk_lieferungen.csv,121
+rheinwerk,SUP02,RW-2600843,S023,P03,2026-10-28,409,6896.22,INR,rheinwerk_lieferungen.csv,122
+rheinwerk,SUP02,RW-2600850,S042,P02,2026-09-10,337,8524.68,INR,rheinwerk_lieferungen.csv,123
+rheinwerk,SUP02,RW-2600858,S042,P01,2026-09-17,358,8266.07,INR,rheinwerk_lieferungen.csv,124
+rheinwerk,SUP02,RW-2600863,S023,P02,2026-10-01,193,6940.19,INR,rheinwerk_lieferungen.csv,125
+rheinwerk,SUP02,RW-2600874,S042,P01,2026-10-05,402,6994.02,INR,rheinwerk_lieferungen.csv,126
+rheinwerk,SUP02,RW-2600881,S023,P01,2026-11-10,38,6234.07,INR,rheinwerk_lieferungen.csv,127
+rheinwerk,SUP02,RW-2600883,S009,P03,2026-10-02,243,7823.16,INR,rheinwerk_lieferungen.csv,128
+rheinwerk,SUP02,RW-2600889,S023,P03,2026-11-30,40,6989.72,INR,rheinwerk_lieferungen.csv,129
+rheinwerk,SUP02,RW-2600899,S042,P02,2026-10-28,196,7630.39,INR,rheinwerk_lieferungen.csv,130
+rheinwerk,SUP02,RW-2600904,S023,P02,2026-10-19,27,6951.43,INR,rheinwerk_lieferungen.csv,131
+rheinwerk,SUP02,RW-2600913,S042,P01,2026-09-29,44,7848.32,INR,rheinwerk_lieferungen.csv,132
+rheinwerk,SUP02,RW-2600923,S042,P01,2026-11-17,122,8108.97,INR,rheinwerk_lieferungen.csv,133
+rheinwerk,SUP02,RW-2600925,S023,P01,2026-12-09,28,7083.81,INR,rheinwerk_lieferungen.csv,134
+rheinwerk,SUP02,RW-2600935,S023,P02,2026-11-02,42,7046.67,INR,rheinwerk_lieferungen.csv,135
+rheinwerk,SUP02,RW-2600938,S009,P02,2026-10-03,154,7102.21,INR,rheinwerk_lieferungen.csv,136
+rheinwerk,SUP02,RW-2600949,S023,P02,2026-09-28,388,6445.95,INR,rheinwerk_lieferungen.csv,137
+rheinwerk,SUP02,RW-2600958,S009,P02,2026-10-17,449,6415.19,INR,rheinwerk_lieferungen.csv,138
+rheinwerk,SUP02,RW-2600983,S023,P02,2026-11-18,51,7408.79,INR,rheinwerk_lieferungen.csv,142
+rheinwerk,SUP02,RW-2600987,S023,P01,2026-09-12,450,7509.17,INR,rheinwerk_lieferungen.csv,143
+rheinwerk,SUP02,RW-2600995,S042,P01,2026-11-09,428,8143.46,INR,rheinwerk_lieferungen.csv,144
+rheinwerk,SUP02,RW-2601012,S042,P03,2026-09-05,448,8190.87,INR,rheinwerk_lieferungen.csv,146
+rheinwerk,SUP02,RW-2601018,S042,P03,2026-10-25,415,8622.48,INR,rheinwerk_lieferungen.csv,147
+rheinwerk,SUP02,RW-2601025,S009,P02,2026-11-27,38,6418.9,INR,rheinwerk_lieferungen.csv,148
+rheinwerk,SUP02,RW-2601041,S042,P01,2026-12-11,105,8475.85,INR,rheinwerk_lieferungen.csv,150
+rheinwerk,SUP02,RW-2601046,S009,P03,2026-10-15,452,6880.41,INR,rheinwerk_lieferungen.csv,151
+rheinwerk,SUP02,RW-2601052,S042,P01,2026-12-14,184,8345.67,INR,rheinwerk_lieferungen.csv,152
+rheinwerk,SUP02,RW-2601069,S042,P03,2026-09-19,377,8185.88,INR,rheinwerk_lieferungen.csv,154
+rheinwerk,SUP02,RW-2601074,S042,P01,2026-10-13,171,8489.93,INR,rheinwerk_lieferungen.csv,155
+rheinwerk,SUP02,RW-2601081,S042,P02,2026-11-09,23,7301.58,INR,rheinwerk_lieferungen.csv,156
+rheinwerk,SUP02,RW-2601089,S009,P03,2026-11-22,299,7606.36,INR,rheinwerk_lieferungen.csv,157
+rheinwerk,SUP02,RW-2601092,S042,P03,2026-11-01,353,8003.91,INR,rheinwerk_lieferungen.csv,158
+rheinwerk,SUP02,RW-2601100,S042,P02,2026-11-06,286,7271.01,INR,rheinwerk_lieferungen.csv,159
+rheinwerk,SUP02,RW-2601112,S009,P01,2026-10-17,70,7694.66,INR,rheinwerk_lieferungen.csv,160
+rheinwerk,SUP02,RW-2601117,S042,P03,2026-09-04,191,7303.4,INR,rheinwerk_lieferungen.csv,161
+rheinwerk,SUP02,RW-2601123,S023,P03,2026-12-14,121,7842.6,INR,rheinwerk_lieferungen.csv,162
+rheinwerk,SUP02,RW-2601133,S042,P01,2026-10-10,196,7897.75,INR,rheinwerk_lieferungen.csv,163
+rheinwerk,SUP02,RW-2601140,S042,P02,2026-10-05,22,8608.66,INR,rheinwerk_lieferungen.csv,164
+rheinwerk,SUP02,RW-2601144,S042,P02,2026-11-25,321,8494.02,INR,rheinwerk_lieferungen.csv,165
+rheinwerk,SUP02,RW-2601151,S009,P02,2026-09-13,232,6309.53,INR,rheinwerk_lieferungen.csv,166
+rheinwerk,SUP02,RW-2601155,S009,P02,2026-10-15,23,6816.4,INR,rheinwerk_lieferungen.csv,167
+rheinwerk,SUP02,RW-2601167,S023,P03,2026-11-01,311,6841.57,INR,rheinwerk_lieferungen.csv,168
+rheinwerk,SUP02,RW-2601169,S042,P01,2026-09-25,416,7174.72,INR,rheinwerk_lieferungen.csv,169
+rheinwerk,SUP02,RW-2601179,S009,P03,2026-10-08,208,6316.51,INR,rheinwerk_lieferungen.csv,170
+rheinwerk,SUP02,RW-2601186,S042,P02,2026-10-04,447,7409.75,INR,rheinwerk_lieferungen.csv,171
+rheinwerk,SUP02,RW-2601192,S042,P02,2026-12-05,233,6790.48,INR,rheinwerk_lieferungen.csv,172
+rheinwerk,SUP02,RW-2601202,S009,P02,2026-10-15,133,6734.19,INR,rheinwerk_lieferungen.csv,173
+rheinwerk,SUP02,RW-2601204,S009,P02,2026-12-06,464,6607.41,INR,rheinwerk_lieferungen.csv,174
+rheinwerk,SUP02,RW-2601212,S042,P02,2026-11-07,451,6850.68,INR,rheinwerk_lieferungen.csv,175
+rheinwerk,SUP02,RW-2601225,S042,P03,2026-11-13,324,7572.87,INR,rheinwerk_lieferungen.csv,177
+rheinwerk,SUP02,RW-2601236,S023,P03,2026-09-23,222,7865.71,INR,rheinwerk_lieferungen.csv,178
+rheinwerk,SUP02,RW-2601243,S023,P02,2026-11-19,4,7653.25,INR,rheinwerk_lieferungen.csv,179
+rheinwerk,SUP02,RW-2601246,S023,P01,2026-09-26,18,6996.99,INR,rheinwerk_lieferungen.csv,180
+rheinwerk,SUP02,RW-2601259,S009,P03,2026-12-07,47,6946.44,INR,rheinwerk_lieferungen.csv,181
+bayline,SUP03,BL-2600004,S037,P02,2026-09-25,441,9686.36,INR,bayline_export.txt,2
+bayline,SUP03,BL-2600010,S030,P01,2026-10-02,276,9497.86,INR,bayline_export.txt,3
+bayline,SUP03,BL-2600018,S043,P01,2026-11-14,355,5299.63,INR,bayline_export.txt,4
+bayline,SUP03,BL-2600033,S030,P02,2026-12-10,81,9715.29,INR,bayline_export.txt,6
+bayline,SUP03,BL-2600040,S028,P03,2026-09-23,385,3527.46,INR,bayline_export.txt,7
+bayline,SUP03,BL-2600045,S037,P02,2026-10-28,93,8550.23,INR,bayline_export.txt,8
+bayline,SUP03,BL-2600054,S045,P03,2026-12-10,243,1993.51,INR,bayline_export.txt,9
+bayline,SUP03,BL-2600075,S045,P02,2026-09-29,166,1675.44,INR,bayline_export.txt,12
+bayline,SUP03,BL-2600081,S043,P03,2026-09-15,445,5383.79,INR,bayline_export.txt,13
+bayline,SUP03,BL-2600089,S017,P02,2026-09-04,64,13249.27,INR,bayline_export.txt,14
+bayline,SUP03,BL-2600091,S007,P01,2026-09-14,199,2343.5,INR,bayline_export.txt,15
+bayline,SUP03,BL-2600104,S037,P03,2026-11-23,75,9616.33,INR,bayline_export.txt,16
+bayline,SUP03,BL-2600106,S030,P02,2026-10-14,69,9659.8,INR,bayline_export.txt,17
+bayline,SUP03,BL-2600116,S017,P01,2026-11-21,49,14832.36,INR,bayline_export.txt,18
+bayline,SUP03,BL-2600125,S043,P01,2026-10-18,275,4587.51,INR,bayline_export.txt,19
+bayline,SUP03,BL-2600137,S017,P03,2026-09-27,368,13865.44,INR,bayline_export.txt,21
+bayline,SUP03,BL-2600144,S045,P01,2026-11-03,212,1714.23,INR,bayline_export.txt,22
+bayline,SUP03,BL-2600151,S017,P03,2026-12-11,447,12994.02,INR,bayline_export.txt,23
+bayline,SUP03,BL-2600157,S028,P01,2026-10-19,429,3156.24,INR,bayline_export.txt,24
+bayline,SUP03,BL-2600163,S045,P03,2026-10-08,183,1785.8,INR,bayline_export.txt,25
+bayline,SUP03,BL-2600168,S045,P01,2026-09-15,398,1692.08,INR,bayline_export.txt,26
+bayline,SUP03,BL-2600177,S035,P01,2026-09-16,342,7175.72,INR,bayline_export.txt,27
+bayline,SUP03,BL-2600183,S007,P03,2026-09-22,199,2666.08,INR,bayline_export.txt,28
+bayline,SUP03,BL-2600192,S007,P02,2026-10-28,82,2560.38,INR,bayline_export.txt,29
+bayline,SUP03,BL-2600197,S017,P02,2026-09-05,197,14997.1,INR,bayline_export.txt,30
+bayline,SUP03,BL-2600206,S035,P03,2026-11-12,171,6007.41,INR,bayline_export.txt,31
+bayline,SUP03,BL-2600214,S035,P01,2026-10-14,110,5992.78,INR,bayline_export.txt,32
+bayline,SUP03,BL-2600219,S035,P02,2026-11-07,267,6837.13,INR,bayline_export.txt,33
+bayline,SUP03,BL-2600230,S007,P01,2026-10-16,74,2432.34,INR,bayline_export.txt,34
+bayline,SUP03,BL-2600237,S043,P03,2026-09-27,443,4684.63,INR,bayline_export.txt,35
+bayline,SUP03,BL-2600241,S004,P03,2026-11-24,48,7286.95,INR,bayline_export.txt,36
+bayline,SUP03,BL-2600250,S030,P01,2026-09-02,277,9951.45,INR,bayline_export.txt,37
+bayline,SUP03,BL-2600260,S030,P01,2026-10-27,427,8558.83,INR,bayline_export.txt,39
+bayline,SUP03,BL-2600266,S030,P03,2026-11-16,37,9764.62,INR,bayline_export.txt,40
+bayline,SUP03,BL-2600274,S035,P02,2026-09-17,245,7496.45,INR,bayline_export.txt,41
+bayline,SUP03,BL-2600285,S030,P02,2026-09-29,166,8248.69,INR,bayline_export.txt,42
+bayline,SUP03,BL-2600291,S035,P02,2026-11-15,201,6066.42,INR,bayline_export.txt,43
+bayline,SUP03,BL-2600298,S004,P02,2026-12-08,90,7090.2,INR,bayline_export.txt,44
+bayline,SUP03,BL-2600307,S043,P02,2026-11-19,288,5173.26,INR,bayline_export.txt,45
+bayline,SUP03,BL-2600319,S035,P03,2026-09-08,311,7099.84,INR,bayline_export.txt,47
+bayline,SUP03,BL-2600324,S007,P03,2026-11-18,476,2533.85,INR,bayline_export.txt,48
+bayline,SUP03,BL-2600335,S007,P01,2026-09-09,170,2548.61,INR,bayline_export.txt,49
+bayline,SUP03,BL-2600346,S035,P02,2026-10-27,240,7161.59,INR,bayline_export.txt,51
+bayline,SUP03,BL-2600352,S045,P03,2026-11-01,281,1997.12,INR,bayline_export.txt,52
+bayline,SUP03,BL-2600361,S017,P02,2026-11-18,218,13595.98,INR,bayline_export.txt,53
+bayline,SUP03,BL-2600364,S045,P02,2026-12-13,131,1631.27,INR,bayline_export.txt,54
+bayline,SUP03,BL-2600375,S004,P01,2026-10-18,53,7925.65,INR,bayline_export.txt,55
+bayline,SUP03,BL-2600383,S037,P03,2026-10-12,473,8358.17,INR,bayline_export.txt,56
+bayline,SUP03,BL-2600390,S045,P02,2026-12-08,275,1794.09,INR,bayline_export.txt,57
+bayline,SUP03,BL-2600394,S037,P03,2026-11-02,184,9802.87,INR,bayline_export.txt,58
+bayline,SUP03,BL-2600404,S030,P03,2026-11-26,429,8744.82,INR,bayline_export.txt,59
+bayline,SUP03,BL-2600412,S007,P01,2026-09-12,120,2622.8,INR,bayline_export.txt,60
+bayline,SUP03,BL-2600416,S035,P02,2026-10-07,159,6984.28,INR,bayline_export.txt,61
+bayline,SUP03,BL-2600430,S007,P02,2026-10-17,1,2636.1,INR,bayline_export.txt,63
+bayline,SUP03,BL-2600435,S017,P03,2026-12-14,348,15593.34,INR,bayline_export.txt,64
+bayline,SUP03,BL-2600447,S017,P03,2026-10-14,62,13490.34,INR,bayline_export.txt,65
+bayline,SUP03,BL-2600454,S043,P01,2026-10-09,53,5786.2,INR,bayline_export.txt,66
+bayline,SUP03,BL-2600460,S037,P03,2026-09-15,387,9987.98,INR,bayline_export.txt,67
+bayline,SUP03,BL-2600465,S017,P01,2026-10-15,117,14027.45,INR,bayline_export.txt,68
+bayline,SUP03,BL-2600469,S045,P02,2026-11-21,308,1834.24,INR,bayline_export.txt,69
+bayline,SUP03,BL-2600481,S007,P03,2026-10-22,438,2251.64,INR,bayline_export.txt,70
+bayline,SUP03,BL-2600483,S004,P03,2026-11-30,372,6842.65,INR,bayline_export.txt,71
+bayline,SUP03,BL-2600498,S028,P03,2026-10-02,18,3638.06,INR,bayline_export.txt,73
+bayline,SUP03,BL-2600505,S004,P01,2026-11-27,142,6685.75,INR,bayline_export.txt,74
+bayline,SUP03,BL-2600514,S035,P02,2026-11-10,355,6391.9,INR,bayline_export.txt,75
+bayline,SUP03,BL-2600518,S030,P01,2026-11-13,267,7922.91,INR,bayline_export.txt,76
+bayline,SUP03,BL-2600526,S004,P03,2026-11-20,339,6571.84,INR,bayline_export.txt,77
+bayline,SUP03,BL-2600533,S004,P02,2026-12-14,60,7069.11,INR,bayline_export.txt,78
+bayline,SUP03,BL-2600550,S035,P01,2026-10-13,289,7152.44,INR,bayline_export.txt,80
+bayline,SUP03,BL-2600557,S043,P02,2026-09-01,232,5291.82,INR,bayline_export.txt,81
+bayline,SUP03,BL-2600562,S043,P01,2026-09-12,334,5335.54,INR,bayline_export.txt,82
+bayline,SUP03,BL-2600573,S028,P01,2026-09-24,473,3021.58,INR,bayline_export.txt,83
+bayline,SUP03,BL-2600577,S037,P01,2026-11-19,143,9218.22,INR,bayline_export.txt,84
+bayline,SUP03,BL-2600583,S004,P02,2026-11-10,357,7375.65,INR,bayline_export.txt,85
+bayline,SUP03,BL-2600597,S007,P02,2026-09-29,132,2541.6,INR,bayline_export.txt,87
+bayline,SUP03,BL-2600605,S037,P02,2026-09-10,329,8999.65,INR,bayline_export.txt,88
+bayline,SUP03,BL-2600614,S035,P03,2026-09-12,421,6030.94,INR,bayline_export.txt,89
+bayline,SUP03,BL-2600616,S007,P03,2026-12-04,77,2614.66,INR,bayline_export.txt,90
+bayline,SUP03,BL-2600633,S028,P02,2026-12-14,454,3623.93,INR,bayline_export.txt,92
+bayline,SUP03,BL-2600663,S037,P02,2026-10-14,415,8050.99,INR,bayline_export.txt,96
+bayline,SUP03,BL-2600667,S028,P03,2026-10-14,83,2925.66,INR,bayline_export.txt,97
+bayline,SUP03,BL-2600678,S037,P02,2026-10-20,418,9446.9,INR,bayline_export.txt,98
+bayline,SUP03,BL-2600681,S037,P01,2026-09-17,97,8082.72,INR,bayline_export.txt,99
+bayline,SUP03,BL-2600690,S035,P02,2026-11-01,29,6098.36,INR,bayline_export.txt,100
+bayline,SUP03,BL-2600696,S043,P02,2026-12-04,472,4949.73,INR,bayline_export.txt,101
+bayline,SUP03,BL-2600703,S037,P02,2026-09-27,440,9078.32,INR,bayline_export.txt,102
+bayline,SUP03,BL-2600708,S037,P03,2026-09-13,245,8529.92,INR,bayline_export.txt,103
+bayline,SUP03,BL-2600715,S017,P02,2026-09-18,10,12815.66,INR,bayline_export.txt,104
+bayline,SUP03,BL-2600722,S045,P02,2026-11-28,391,1845.74,INR,bayline_export.txt,105
+bayline,SUP03,BL-2600732,S043,P02,2026-11-03,42,4908.01,INR,bayline_export.txt,106
+bayline,SUP03,BL-2600737,S007,P02,2026-09-13,426,2492.83,INR,bayline_export.txt,107
+bayline,SUP03,BL-2600746,S017,P02,2026-10-14,286,15332.34,INR,bayline_export.txt,108
+bayline,SUP03,BL-2600751,S045,P01,2026-11-16,186,1610.46,INR,bayline_export.txt,109
+bayline,SUP03,BL-2600758,S043,P03,2026-09-09,474,5518.3,INR,bayline_export.txt,110
+bayline,SUP03,BL-2600769,S007,P02,2026-09-29,185,2650.48,INR,bayline_export.txt,111
+bayline,SUP03,BL-2600776,S030,P03,2026-11-04,235,9373.04,INR,bayline_export.txt,112
+bayline,SUP03,BL-2600779,S045,P02,2026-10-01,133,1866.47,INR,bayline_export.txt,113
+bayline,SUP03,BL-2600784,S028,P02,2026-11-25,409,3117.3,INR,bayline_export.txt,114
+bayline,SUP03,BL-2600793,S030,P01,2026-09-18,36,9088.9,INR,bayline_export.txt,115
+bayline,SUP03,BL-2600803,S017,P03,2026-09-02,8,13534.55,INR,bayline_export.txt,116
+bayline,SUP03,BL-2600805,S045,P03,2026-09-09,291,1838.38,INR,bayline_export.txt,117
+bayline,SUP03,BL-2600815,S017,P01,2026-11-26,414,13444.78,INR,bayline_export.txt,118
+bayline,SUP03,BL-2600820,S045,P01,2026-09-23,211,1919.97,INR,bayline_export.txt,119
+bayline,SUP03,BL-2600827,S007,P03,2026-12-05,433,2696.3,INR,bayline_export.txt,120
+bayline,SUP03,BL-2600835,S037,P02,2026-10-10,52,8296.07,INR,bayline_export.txt,121
+bayline,SUP03,BL-2600844,S037,P03,2026-10-09,241,9871.64,INR,bayline_export.txt,122
+bayline,SUP03,BL-2600867,S045,P01,2026-10-05,112,1591.71,INR,bayline_export.txt,125
+bayline,SUP03,BL-2600869,S035,P02,2026-10-28,279,6963.03,INR,bayline_export.txt,126
+bayline,SUP03,BL-2600877,S007,P03,2026-10-20,25,2272.02,INR,bayline_export.txt,127
+bayline,SUP03,BL-2600884,S007,P03,2026-11-28,459,2405.02,INR,bayline_export.txt,128
+bayline,SUP03,BL-2600893,S017,P01,2026-11-20,37,14514.76,INR,bayline_export.txt,129
+bayline,SUP03,BL-2600900,S017,P03,2026-10-02,116,12376.5,INR,bayline_export.txt,130
+bayline,SUP03,BL-2600916,S017,P01,2026-09-26,219,13862.44,INR,bayline_export.txt,132
+bayline,SUP03,BL-2600920,S007,P01,2026-09-27,450,2354.05,INR,bayline_export.txt,133
+bayline,SUP03,BL-2600927,S004,P01,2026-11-03,478,6636.66,INR,bayline_export.txt,134
+bayline,SUP03,BL-2600937,S035,P01,2026-10-02,359,5996.12,INR,bayline_export.txt,135
+bayline,SUP03,BL-2600939,S028,P01,2026-10-04,191,3086.33,INR,bayline_export.txt,136
+bayline,SUP03,BL-2600951,S043,P03,2026-12-08,10,5409.64,INR,bayline_export.txt,137
+bayline,SUP03,BL-2600952,S030,P03,2026-11-09,320,9521.58,INR,bayline_export.txt,138
+bayline,SUP03,BL-2600962,S037,P02,2026-09-09,129,8925.02,INR,bayline_export.txt,139
+bayline,SUP03,BL-2600967,S037,P03,2026-11-14,409,9087.08,INR,bayline_export.txt,140
+bayline,SUP03,BL-2600974,S007,P01,2026-11-14,179,2466.34,INR,bayline_export.txt,141
+bayline,SUP03,BL-2600981,S030,P02,2026-12-05,270,8905.71,INR,bayline_export.txt,142
+bayline,SUP03,BL-2600989,S007,P01,2026-11-18,295,2328.45,INR,bayline_export.txt,143
+bayline,SUP03,BL-2600995,S045,P01,2026-10-29,403,1965.96,INR,bayline_export.txt,144
+bayline,SUP03,BL-2601002,S030,P02,2026-10-01,17,8132.8,INR,bayline_export.txt,145
+bayline,SUP03,BL-2601012,S035,P01,2026-09-15,275,6244.53,INR,bayline_export.txt,146
+bayline,SUP03,BL-2601016,S035,P03,2026-11-20,51,6072.5,INR,bayline_export.txt,147
+bayline,SUP03,BL-2601022,S043,P03,2026-11-19,463,5551.56,INR,bayline_export.txt,148
+bayline,SUP03,BL-2601035,S030,P02,2026-10-22,324,8860.69,INR,bayline_export.txt,149
+bayline,SUP03,BL-2601046,S004,P03,2026-11-16,99,6356.16,INR,bayline_export.txt,151
+bayline,SUP03,BL-2601051,S028,P01,2026-09-14,347,3679.43,INR,bayline_export.txt,152
+bayline,SUP03,BL-2601061,S017,P03,2026-11-15,108,14711.75,INR,bayline_export.txt,153
+bayline,SUP03,BL-2601065,S045,P02,2026-10-21,242,1771.31,INR,bayline_export.txt,154
+bayline,SUP03,BL-2601075,S035,P03,2026-09-12,10,7102.85,INR,bayline_export.txt,155
+bayline,SUP03,BL-2601079,S037,P03,2026-10-13,15,8285.67,INR,bayline_export.txt,156
+bayline,SUP03,BL-2601089,S043,P01,2026-10-11,182,5734.42,INR,bayline_export.txt,157
+bayline,SUP03,BL-2601096,S043,P03,2026-09-22,63,5136.67,INR,bayline_export.txt,158
+bayline,SUP03,BL-2601105,S045,P01,2026-11-07,440,1869.93,INR,bayline_export.txt,159
+bayline,SUP03,BL-2601111,S045,P03,2026-10-21,36,1842.21,INR,bayline_export.txt,160
+deccan,SUP04,DC-2600000,S020,P03,2026-09-11,192,15275.11,INR,deccan_dispatch_report.xlsx,4
+deccan,SUP04,DC-2600012,S003,P02,2026-10-05,396,10410.57,INR,deccan_dispatch_report.xlsx,5
+deccan,SUP04,DC-2600020,S011,P03,2026-09-28,144,4253.63,INR,deccan_dispatch_report.xlsx,6
+deccan,SUP04,DC-2600027,S013,P03,2026-09-13,84,5244.94,INR,deccan_dispatch_report.xlsx,7
+deccan,SUP04,DC-2600033,S018,P02,2026-10-18,180,10048.7,INR,deccan_dispatch_report.xlsx,8
+deccan,SUP04,DC-2600036,S011,P01,2026-12-02,312,4424.48,INR,deccan_dispatch_report.xlsx,9
+deccan,SUP04,DC-2600046,S011,P03,2026-09-24,36,4977.13,INR,deccan_dispatch_report.xlsx,10
+deccan,SUP04,DC-2600055,S021,P01,2026-11-14,84,11582.46,INR,deccan_dispatch_report.xlsx,11
+deccan,SUP04,DC-2600062,S013,P02,2026-11-30,360,5296.22,INR,deccan_dispatch_report.xlsx,12
+deccan,SUP04,DC-2600069,S012,P02,2026-11-29,264,8706.67,INR,deccan_dispatch_report.xlsx,13
+deccan,SUP04,DC-2600075,S020,P01,2026-11-20,300,15043.61,INR,deccan_dispatch_report.xlsx,14
+deccan,SUP04,DC-2600077,S021,P01,2026-09-08,216,11625.06,INR,deccan_dispatch_report.xlsx,15
+deccan,SUP04,DC-2600086,S012,P01,2026-11-03,24,9606.92,INR,deccan_dispatch_report.xlsx,16
+deccan,SUP04,DC-2600091,S026,P02,2026-10-02,108,12764.59,INR,deccan_dispatch_report.xlsx,17
+deccan,SUP04,DC-2600101,S021,P01,2026-11-16,48,11353.34,INR,deccan_dispatch_report.xlsx,18
+deccan,SUP04,DC-2600109,S034,P01,2026-09-25,168,10995.18,INR,deccan_dispatch_report.xlsx,19
+deccan,SUP04,DC-2600117,S012,P02,2026-12-09,60,9000.18,INR,deccan_dispatch_report.xlsx,20
+deccan,SUP04,DC-2600125,S018,P01,2026-11-02,300,11902.09,INR,deccan_dispatch_report.xlsx,21
+deccan,SUP04,DC-2600132,S012,P01,2026-10-11,252,10619.14,INR,deccan_dispatch_report.xlsx,22
+deccan,SUP04,DC-2600141,S034,P03,2026-09-13,132,11254.06,INR,deccan_dispatch_report.xlsx,24
+deccan,SUP04,DC-2600147,S012,P02,2026-09-15,324,9028.18,INR,deccan_dispatch_report.xlsx,25
+deccan,SUP04,DC-2600154,S013,P02,2026-10-18,24,5063.84,INR,deccan_dispatch_report.xlsx,26
+deccan,SUP04,DC-2600166,S034,P02,2026-12-04,348,12303.76,INR,deccan_dispatch_report.xlsx,27
+deccan,SUP04,DC-2600174,S018,P01,2026-09-10,348,11975.07,INR,deccan_dispatch_report.xlsx,28
+deccan,SUP04,DC-2600180,S021,P03,2026-11-17,444,11962.84,INR,deccan_dispatch_report.xlsx,29
+deccan,SUP04,DC-2600194,S034,P02,2026-09-19,360,9962.23,INR,deccan_dispatch_report.xlsx,31
+deccan,SUP04,DC-2600202,S021,P01,2026-09-10,276,13245.65,INR,deccan_dispatch_report.xlsx,32
+deccan,SUP04,DC-2600208,S012,P03,2026-09-07,216,9414.69,INR,deccan_dispatch_report.xlsx,33
+deccan,SUP04,DC-2600218,S020,P03,2026-09-01,108,16052.43,INR,deccan_dispatch_report.xlsx,35
+deccan,SUP04,DC-2600228,S018,P02,2026-09-24,336,11294.07,INR,deccan_dispatch_report.xlsx,36
+deccan,SUP04,DC-2600234,S011,P01,2026-09-06,420,4745.37,INR,deccan_dispatch_report.xlsx,37
+deccan,SUP04,DC-2600242,S026,P02,2026-09-08,240,14046.46,INR,deccan_dispatch_report.xlsx,38
+deccan,SUP04,DC-2600251,S012,P02,2026-11-06,300,10144.33,INR,deccan_dispatch_report.xlsx,39
+deccan,SUP04,DC-2600256,S011,P01,2026-10-24,420,5072.8,INR,deccan_dispatch_report.xlsx,40
+deccan,SUP04,DC-2600272,S011,P03,2026-12-05,204,4252.21,INR,deccan_dispatch_report.xlsx,42
+deccan,SUP04,DC-2600283,S003,P03,2026-10-02,120,11776.66,INR,deccan_dispatch_report.xlsx,44
+deccan,SUP04,DC-2600287,S012,P01,2026-11-22,432,10538.93,INR,deccan_dispatch_report.xlsx,45
+deccan,SUP04,DC-2600305,S011,P01,2026-11-16,240,4475.65,INR,deccan_dispatch_report.xlsx,47
+deccan,SUP04,DC-2600314,S011,P01,2026-09-09,48,5173.31,INR,deccan_dispatch_report.xlsx,48
+deccan,SUP04,DC-2600319,S013,P02,2026-09-13,156,5661.23,INR,deccan_dispatch_report.xlsx,49
+deccan,SUP04,DC-2600327,S034,P01,2026-10-20,408,11148.95,INR,deccan_dispatch_report.xlsx,50
+deccan,SUP04,DC-2600341,S020,P03,2026-11-01,384,16065.2,INR,deccan_dispatch_report.xlsx,52
+deccan,SUP04,DC-2600355,S034,P03,2026-11-11,384,11280.91,INR,deccan_dispatch_report.xlsx,54
+deccan,SUP04,DC-2600360,S013,P01,2026-09-05,60,5241.51,INR,deccan_dispatch_report.xlsx,55
+deccan,SUP04,DC-2600367,S018,P01,2026-09-30,156,9761.05,INR,deccan_dispatch_report.xlsx,56
+deccan,SUP04,DC-2600376,S003,P01,2026-09-15,12,11797.8,INR,deccan_dispatch_report.xlsx,57
+deccan,SUP04,DC-2600382,S003,P01,2026-09-06,156,11544.77,INR,deccan_dispatch_report.xlsx,58
+deccan,SUP04,DC-2600386,S026,P03,2026-10-29,360,15176.76,INR,deccan_dispatch_report.xlsx,59
+deccan,SUP04,DC-2600394,S013,P02,2026-09-25,144,6149.88,INR,deccan_dispatch_report.xlsx,60
+deccan,SUP04,DC-2600405,S021,P02,2026-11-10,228,11677.29,INR,deccan_dispatch_report.xlsx,61
+deccan,SUP04,DC-2600415,S021,P03,2026-12-04,168,11488.34,INR,deccan_dispatch_report.xlsx,63
+deccan,SUP04,DC-2600423,S011,P01,2026-09-12,336,5230.42,INR,deccan_dispatch_report.xlsx,64
+deccan,SUP04,DC-2600429,S003,P02,2026-12-02,444,12187.69,INR,deccan_dispatch_report.xlsx,65
+deccan,SUP04,DC-2600436,S003,P03,2026-10-11,456,10605.14,INR,deccan_dispatch_report.xlsx,66
+deccan,SUP04,DC-2600446,S011,P02,2026-12-01,240,4950.79,INR,deccan_dispatch_report.xlsx,67
+deccan,SUP04,DC-2600451,S018,P02,2026-09-14,48,11512.97,INR,deccan_dispatch_report.xlsx,68
+deccan,SUP04,DC-2600468,S020,P01,2026-11-19,144,15787.44,INR,deccan_dispatch_report.xlsx,70
+deccan,SUP04,DC-2600476,S021,P01,2026-10-29,12,13078.56,INR,deccan_dispatch_report.xlsx,72
+deccan,SUP04,DC-2600489,S020,P03,2026-09-13,252,16216.71,INR,deccan_dispatch_report.xlsx,73
+deccan,SUP04,DC-2600490,S012,P03,2026-09-29,216,9584.49,INR,deccan_dispatch_report.xlsx,74
+deccan,SUP04,DC-2600497,S020,P01,2026-10-29,60,14633.3,INR,deccan_dispatch_report.xlsx,75
+deccan,SUP04,DC-2600507,S018,P02,2026-10-27,144,11797.43,INR,deccan_dispatch_report.xlsx,76
+deccan,SUP04,DC-2600517,S012,P01,2026-10-19,300,8999.38,INR,deccan_dispatch_report.xlsx,77
+deccan,SUP04,DC-2600523,S011,P01,2026-10-07,240,4642.24,INR,deccan_dispatch_report.xlsx,78
+deccan,SUP04,DC-2600526,S034,P03,2026-11-17,156,11682.84,INR,deccan_dispatch_report.xlsx,79
+deccan,SUP04,DC-2600532,S013,P03,2026-09-23,84,5289.08,INR,deccan_dispatch_report.xlsx,80
+deccan,SUP04,DC-2600547,S012,P01,2026-10-15,384,10708.15,INR,deccan_dispatch_report.xlsx,82
+deccan,SUP04,DC-2600553,S026,P03,2026-12-01,12,13721.06,INR,deccan_dispatch_report.xlsx,83
+deccan,SUP04,DC-2600566,S003,P02,2026-11-20,72,11540.36,INR,deccan_dispatch_report.xlsx,84
+deccan,SUP04,DC-2600570,S021,P01,2026-10-30,300,10675.86,INR,deccan_dispatch_report.xlsx,85
+deccan,SUP04,DC-2600575,S026,P03,2026-10-15,180,14928.7,INR,deccan_dispatch_report.xlsx,86
+deccan,SUP04,DC-2600585,S020,P03,2026-10-15,348,16223.04,INR,deccan_dispatch_report.xlsx,87
+deccan,SUP04,DC-2600595,S020,P01,2026-12-03,72,13111.11,INR,deccan_dispatch_report.xlsx,89
+deccan,SUP04,DC-2600606,S018,P01,2026-11-10,72,10510.67,INR,deccan_dispatch_report.xlsx,90
+deccan,SUP04,DC-2600612,S026,P02,2026-09-19,468,13915.02,INR,deccan_dispatch_report.xlsx,91
+deccan,SUP04,DC-2600617,S020,P02,2026-11-04,264,15537.66,INR,deccan_dispatch_report.xlsx,92
+deccan,SUP04,DC-2600626,S011,P01,2026-12-04,156,4640.96,INR,deccan_dispatch_report.xlsx,93
+deccan,SUP04,DC-2600633,S026,P01,2026-09-14,192,13423.16,INR,deccan_dispatch_report.xlsx,94
+deccan,SUP04,DC-2600637,S012,P03,2026-11-13,204,10040.19,INR,deccan_dispatch_report.xlsx,95
+deccan,SUP04,DC-2600644,S012,P02,2026-12-13,444,10723.19,INR,deccan_dispatch_report.xlsx,96
+deccan,SUP04,DC-2600663,S003,P02,2026-11-11,216,10321.33,INR,deccan_dispatch_report.xlsx,98
+deccan,SUP04,DC-2600670,S013,P01,2026-09-04,96,6205.25,INR,deccan_dispatch_report.xlsx,99
+deccan,SUP04,DC-2600676,S012,P03,2026-09-05,180,8690.67,INR,deccan_dispatch_report.xlsx,100
+deccan,SUP04,DC-2600680,S011,P03,2026-11-02,156,5116.54,INR,deccan_dispatch_report.xlsx,101
+deccan,SUP04,DC-2600688,S003,P02,2026-11-08,24,10460.16,INR,deccan_dispatch_report.xlsx,102
+deccan,SUP04,DC-2600694,S020,P02,2026-10-27,252,14700.08,INR,deccan_dispatch_report.xlsx,103
+deccan,SUP04,DC-2600700,S026,P02,2026-09-15,456,13515.56,INR,deccan_dispatch_report.xlsx,104
+deccan,SUP04,DC-2600709,S013,P02,2026-11-15,468,5996.74,INR,deccan_dispatch_report.xlsx,105
+deccan,SUP04,DC-2600716,S020,P03,2026-09-24,108,13636.03,INR,deccan_dispatch_report.xlsx,106
+deccan,SUP04,DC-2600725,S012,P03,2026-09-10,252,9285.51,INR,deccan_dispatch_report.xlsx,107
+deccan,SUP04,DC-2600740,S018,P01,2026-12-14,204,10585.74,INR,deccan_dispatch_report.xlsx,109
+deccan,SUP04,DC-2600744,S012,P03,2026-09-23,24,9582.34,INR,deccan_dispatch_report.xlsx,110
+deccan,SUP04,DC-2600754,S018,P03,2026-10-27,264,9955.78,INR,deccan_dispatch_report.xlsx,111
+deccan,SUP04,DC-2600761,S018,P02,2026-09-19,108,11147.9,INR,deccan_dispatch_report.xlsx,112
+deccan,SUP04,DC-2600767,S018,P01,2026-10-09,12,9767.98,INR,deccan_dispatch_report.xlsx,113
+deccan,SUP04,DC-2600790,S003,P01,2026-10-13,372,10086.86,INR,deccan_dispatch_report.xlsx,116
+deccan,SUP04,DC-2600796,S020,P01,2026-12-10,372,15795.72,INR,deccan_dispatch_report.xlsx,117
+deccan,SUP04,DC-2600799,S018,P03,2026-10-21,300,10338.12,INR,deccan_dispatch_report.xlsx,118
+deccan,SUP04,DC-2600809,S013,P03,2026-12-02,264,5604.58,INR,deccan_dispatch_report.xlsx,119
+deccan,SUP04,DC-2600816,S018,P01,2026-12-11,432,11228.86,INR,deccan_dispatch_report.xlsx,120
+deccan,SUP04,DC-2600820,S021,P01,2026-10-30,300,12113.54,INR,deccan_dispatch_report.xlsx,121
+deccan,SUP04,DC-2600831,S011,P02,2026-10-15,228,5145.5,INR,deccan_dispatch_report.xlsx,122
+deccan,SUP04,DC-2600835,S012,P02,2026-09-10,60,9115.78,INR,deccan_dispatch_report.xlsx,123
+deccan,SUP04,DC-2600841,S013,P03,2026-09-18,456,5875.98,INR,deccan_dispatch_report.xlsx,124
+deccan,SUP04,DC-2600848,S003,P02,2026-10-14,192,12411.31,INR,deccan_dispatch_report.xlsx,125
+deccan,SUP04,DC-2600856,S018,P02,2026-11-18,468,9695.29,INR,deccan_dispatch_report.xlsx,126
+deccan,SUP04,DC-2600873,S021,P03,2026-10-27,108,13123.76,INR,deccan_dispatch_report.xlsx,128
+deccan,SUP04,DC-2600881,S013,P01,2026-10-12,360,5009.8,INR,deccan_dispatch_report.xlsx,129
+deccan,SUP04,DC-2600882,S012,P02,2026-12-10,348,10502.27,INR,deccan_dispatch_report.xlsx,130
+deccan,SUP04,DC-2600893,S020,P02,2026-11-09,360,15487.58,INR,deccan_dispatch_report.xlsx,131
+deccan,SUP04,DC-2600902,S026,P02,2026-10-08,156,15336.72,INR,deccan_dispatch_report.xlsx,132
+deccan,SUP04,DC-2600903,S034,P03,2026-11-20,324,10672.66,INR,deccan_dispatch_report.xlsx,133
+deccan,SUP04,DC-2600915,S003,P02,2026-09-04,312,10739.36,INR,deccan_dispatch_report.xlsx,134
+deccan,SUP04,DC-2600921,S012,P03,2026-09-26,456,8630.67,INR,deccan_dispatch_report.xlsx,135
+deccan,SUP04,DC-2600930,S018,P03,2026-10-17,60,11900.04,INR,deccan_dispatch_report.xlsx,136
+deccan,SUP04,DC-2600937,S020,P02,2026-11-26,336,14171.43,INR,deccan_dispatch_report.xlsx,137
+deccan,SUP04,DC-2600941,S034,P01,2026-12-01,108,11698.93,INR,deccan_dispatch_report.xlsx,138
+deccan,SUP04,DC-2600947,S026,P03,2026-09-25,96,13019.78,INR,deccan_dispatch_report.xlsx,139
+deccan,SUP04,DC-2600958,S020,P02,2026-09-20,144,14388.82,INR,deccan_dispatch_report.xlsx,140
+deccan,SUP04,DC-2600959,S026,P03,2026-09-03,252,13136.91,INR,deccan_dispatch_report.xlsx,141
+deccan,SUP04,DC-2600966,S013,P01,2026-11-22,24,5250.46,INR,deccan_dispatch_report.xlsx,142
+deccan,SUP04,DC-2600976,S003,P03,2026-11-19,408,10920.84,INR,deccan_dispatch_report.xlsx,143
+deccan,SUP04,DC-2600985,S026,P02,2026-10-09,24,13426.49,INR,deccan_dispatch_report.xlsx,144
+deccan,SUP04,DC-2600992,S020,P02,2026-09-01,228,15861.81,INR,deccan_dispatch_report.xlsx,145
+deccan,SUP04,DC-2600997,S026,P02,2026-10-07,420,14523.22,INR,deccan_dispatch_report.xlsx,146
+deccan,SUP04,DC-2601005,S021,P01,2026-11-18,408,12323.43,INR,deccan_dispatch_report.xlsx,147
+deccan,SUP04,DC-2601008,S013,P02,2026-12-02,60,5849.23,INR,deccan_dispatch_report.xlsx,148
+deccan,SUP04,DC-2601017,S011,P01,2026-12-09,216,4390.85,INR,deccan_dispatch_report.xlsx,149
+deccan,SUP04,DC-2601033,S013,P01,2026-10-29,360,6288.86,INR,deccan_dispatch_report.xlsx,151
+deccan,SUP04,DC-2601038,S020,P03,2026-10-02,36,16401.34,INR,deccan_dispatch_report.xlsx,152
+deccan,SUP04,DC-2601045,S021,P03,2026-11-15,204,11249.04,INR,deccan_dispatch_report.xlsx,153
+kaveri,SUP05,KV88001,S032,P03,2026-10-19,83,12833.46,INR,kaveri_asn.json,record 1 line 1
+kaveri,SUP05,KV88002,S044,P02,2026-09-02,38,2372.14,INR,kaveri_asn.json,record 2 line 1
+kaveri,SUP05,KV88004,S025,P03,2026-12-07,250,1664.98,INR,kaveri_asn.json,record 4 line 1
+kaveri,SUP05,KV88004,S005,P03,2026-12-07,135,2618.65,INR,kaveri_asn.json,record 4 line 2
+kaveri,SUP05,KV88004,S041,P03,2026-12-07,133,860.71,INR,kaveri_asn.json,record 4 line 3
+kaveri,SUP05,KV88005,S025,P03,2026-12-09,74,1664.98,INR,kaveri_asn.json,record 5 line 1
+kaveri,SUP05,KV88006,S024,P01,2026-09-25,56,4248.77,INR,kaveri_asn.json,record 6 line 1
+kaveri,SUP05,KV88007,S002,P02,2026-12-03,242,1572.02,INR,kaveri_asn.json,record 7 line 2
+kaveri,SUP05,KV88007,S031,P02,2026-12-03,299,2846.07,INR,kaveri_asn.json,record 7 line 3
+kaveri,SUP05,KV88007,S005,P02,2026-12-03,266,2618.65,INR,kaveri_asn.json,record 7 line 4
+kaveri,SUP05,KV88010,S006,P01,2026-10-27,75,7609.44,INR,kaveri_asn.json,record 10 line 1
+kaveri,SUP05,KV88010,S032,P01,2026-10-27,152,12833.46,INR,kaveri_asn.json,record 10 line 2
+kaveri,SUP05,KV88010,S044,P01,2026-10-27,162,2372.14,INR,kaveri_asn.json,record 10 line 3
+kaveri,SUP05,KV88011,S044,P01,2026-10-30,161,2372.14,INR,kaveri_asn.json,record 11 line 1
+kaveri,SUP05,KV88011,S002,P01,2026-10-30,190,1572.02,INR,kaveri_asn.json,record 11 line 2
+kaveri,SUP05,KV88011,S031,P01,2026-10-30,205,2846.07,INR,kaveri_asn.json,record 11 line 3
+kaveri,SUP05,KV88012,S041,P03,2026-10-01,120,860.71,INR,kaveri_asn.json,record 12 line 1
+kaveri,SUP05,KV88013,S002,P02,2026-09-20,212,1572.02,INR,kaveri_asn.json,record 13 line 1
+kaveri,SUP05,KV88013,S041,P02,2026-09-20,185,860.71,INR,kaveri_asn.json,record 13 line 2
+kaveri,SUP05,KV88013,S025,P02,2026-09-20,74,1664.98,INR,kaveri_asn.json,record 13 line 3
+kaveri,SUP05,KV88014,S041,P03,2026-11-25,79,860.71,INR,kaveri_asn.json,record 14 line 1
+kaveri,SUP05,KV88014,S006,P03,2026-11-25,36,7609.44,INR,kaveri_asn.json,record 14 line 2
+kaveri,SUP05,KV88014,S025,P03,2026-11-25,171,1664.98,INR,kaveri_asn.json,record 14 line 3
+kaveri,SUP05,KV88015,S024,P01,2026-09-19,4,4248.77,INR,kaveri_asn.json,record 15 line 1
+kaveri,SUP05,KV88016,S006,P01,2026-09-15,261,7609.44,INR,kaveri_asn.json,record 16 line 1
+kaveri,SUP05,KV88017,S002,P01,2026-11-04,11,1572.02,INR,kaveri_asn.json,record 17 line 1
+kaveri,SUP05,KV88018,S044,P03,2026-09-16,278,2372.14,INR,kaveri_asn.json,record 18 line 1
+kaveri,SUP05,KV88018,S032,P03,2026-09-16,145,12833.46,INR,kaveri_asn.json,record 18 line 2
+kaveri,SUP05,KV88018,S002,P03,2026-09-16,211,1572.02,INR,kaveri_asn.json,record 18 line 3
+kaveri,SUP05,KV88018,S006,P03,2026-09-16,172,7609.44,INR,kaveri_asn.json,record 18 line 4
+kaveri,SUP05,KV88019,S031,P02,2026-12-10,23,2846.07,INR,kaveri_asn.json,record 19 line 1
+kaveri,SUP05,KV88019,S041,P02,2026-12-10,98,860.71,INR,kaveri_asn.json,record 19 line 2
+kaveri,SUP05,KV88019,S025,P02,2026-12-10,115,1664.98,INR,kaveri_asn.json,record 19 line 3
+kaveri,SUP05,KV88020,S032,P01,2026-11-27,222,12833.46,INR,kaveri_asn.json,record 20 line 1
+kaveri,SUP05,KV88020,S044,P01,2026-11-27,24,2372.14,INR,kaveri_asn.json,record 20 line 2
+kaveri,SUP05,KV88020,S025,P01,2026-11-27,111,1664.98,INR,kaveri_asn.json,record 20 line 3
+kaveri,SUP05,KV88020,S041,P01,2026-11-27,278,860.71,INR,kaveri_asn.json,record 20 line 4
+kaveri,SUP05,KV88021,S005,P01,2026-09-26,59,2618.65,INR,kaveri_asn.json,record 21 line 1
+kaveri,SUP05,KV88021,S006,P01,2026-09-26,46,7609.44,INR,kaveri_asn.json,record 21 line 2
+kaveri,SUP05,KV88021,S031,P01,2026-09-26,57,2846.07,INR,kaveri_asn.json,record 21 line 3
+kaveri,SUP05,KV88022,S031,P03,2026-11-08,75,2846.07,INR,kaveri_asn.json,record 22 line 1
+kaveri,SUP05,KV88023,S005,P03,2026-12-01,287,2618.65,INR,kaveri_asn.json,record 23 line 1
+kaveri,SUP05,KV88024,S024,P03,2026-09-28,237,4248.77,INR,kaveri_asn.json,record 24 line 1
+kaveri,SUP05,KV88024,S005,P03,2026-09-28,48,2618.65,INR,kaveri_asn.json,record 24 line 2
+kaveri,SUP05,KV88025,S002,P01,2026-11-21,199,1572.02,INR,kaveri_asn.json,record 25 line 1
+kaveri,SUP05,KV88025,S031,P01,2026-11-21,33,2846.07,INR,kaveri_asn.json,record 25 line 2
+kaveri,SUP05,KV88026,S025,P03,2026-10-22,240,1664.98,INR,kaveri_asn.json,record 26 line 1
+kaveri,SUP05,KV88026,S002,P03,2026-10-22,155,1572.02,INR,kaveri_asn.json,record 26 line 2
+kaveri,SUP05,KV88026,S041,P03,2026-10-22,8,860.71,INR,kaveri_asn.json,record 26 line 3
+kaveri,SUP05,KV88026,S024,P03,2026-10-22,16,4248.77,INR,kaveri_asn.json,record 26 line 4
+kaveri,SUP05,KV88027,S025,P02,2026-12-03,209,1664.98,INR,kaveri_asn.json,record 27 line 1
+kaveri,SUP05,KV88027,S005,P02,2026-12-03,34,2618.65,INR,kaveri_asn.json,record 27 line 2
+kaveri,SUP05,KV88027,S032,P02,2026-12-03,268,12833.46,INR,kaveri_asn.json,record 27 line 3
+kaveri,SUP05,KV88028,S006,P02,2026-09-04,143,7609.44,INR,kaveri_asn.json,record 28 line 1
+kaveri,SUP05,KV88028,S025,P02,2026-09-04,248,1664.98,INR,kaveri_asn.json,record 28 line 2
+kaveri,SUP05,KV88029,S025,P02,2026-11-24,179,1664.98,INR,kaveri_asn.json,record 29 line 1
+kaveri,SUP05,KV88029,S002,P02,2026-11-24,132,1572.02,INR,kaveri_asn.json,record 29 line 2
+kaveri,SUP05,KV88029,S031,P02,2026-11-24,191,2846.07,INR,kaveri_asn.json,record 29 line 3
+kaveri,SUP05,KV88030,S005,P02,2026-10-05,39,2618.65,INR,kaveri_asn.json,record 30 line 1
+kaveri,SUP05,KV88030,S031,P02,2026-10-05,128,2846.07,INR,kaveri_asn.json,record 30 line 2
+kaveri,SUP05,KV88030,S025,P02,2026-10-05,56,1664.98,INR,kaveri_asn.json,record 30 line 3
+kaveri,SUP05,KV88031,S031,P03,2026-10-15,121,2846.07,INR,kaveri_asn.json,record 31 line 1
+kaveri,SUP05,KV88031,S024,P03,2026-10-15,278,4248.77,INR,kaveri_asn.json,record 31 line 3
+kaveri,SUP05,KV88031,S044,P03,2026-10-15,219,2372.14,INR,kaveri_asn.json,record 31 line 4
+kaveri,SUP05,KV88032,S032,P02,2026-10-29,175,12833.46,INR,kaveri_asn.json,record 32 line 1
+kaveri,SUP05,KV88032,S041,P02,2026-10-29,193,860.71,INR,kaveri_asn.json,record 32 line 2
+kaveri,SUP05,KV88032,S005,P02,2026-10-29,244,2618.65,INR,kaveri_asn.json,record 32 line 3
+kaveri,SUP05,KV88033,S044,P01,2026-12-14,221,2372.14,INR,kaveri_asn.json,record 33 line 1
+kaveri,SUP05,KV88033,S025,P01,2026-12-14,286,1664.98,INR,kaveri_asn.json,record 33 line 2
+kaveri,SUP05,KV88034,S024,P01,2026-09-08,156,4248.77,INR,kaveri_asn.json,record 34 line 1
+kaveri,SUP05,KV88034,S025,P01,2026-09-08,78,1664.98,INR,kaveri_asn.json,record 34 line 2
+kaveri,SUP05,KV88035,S005,P02,2026-11-25,193,2618.65,INR,kaveri_asn.json,record 35 line 1
+kaveri,SUP05,KV88035,S006,P02,2026-11-25,204,7609.44,INR,kaveri_asn.json,record 35 line 2
+kaveri,SUP05,KV88035,S041,P02,2026-11-25,90,860.71,INR,kaveri_asn.json,record 35 line 3
+kaveri,SUP05,KV88036,S005,P02,2026-09-10,156,2618.65,INR,kaveri_asn.json,record 36 line 1
+kaveri,SUP05,KV88036,S044,P02,2026-09-10,170,2372.14,INR,kaveri_asn.json,record 36 line 3
+kaveri,SUP05,KV88036,S024,P02,2026-09-10,273,4248.77,INR,kaveri_asn.json,record 36 line 4
+kaveri,SUP05,KV88037,S044,P03,2026-10-17,221,2372.14,INR,kaveri_asn.json,record 37 line 1
+kaveri,SUP05,KV88037,S002,P03,2026-10-17,39,1572.02,INR,kaveri_asn.json,record 37 line 2
+kaveri,SUP05,KV88037,S032,P03,2026-10-17,220,12833.46,INR,kaveri_asn.json,record 37 line 3
+kaveri,SUP05,KV88037,S031,P03,2026-10-17,139,2846.07,INR,kaveri_asn.json,record 37 line 4
+kaveri,SUP05,KV88038,S041,P02,2026-11-09,158,860.71,INR,kaveri_asn.json,record 38 line 1
+kaveri,SUP05,KV88038,S044,P02,2026-11-09,298,2372.14,INR,kaveri_asn.json,record 38 line 2
+kaveri,SUP05,KV88038,S024,P02,2026-11-09,181,4248.77,INR,kaveri_asn.json,record 38 line 3
+kaveri,SUP05,KV88038,S025,P02,2026-11-09,151,1664.98,INR,kaveri_asn.json,record 38 line 4
+kaveri,SUP05,KV88039,S041,P03,2026-10-10,17,860.71,INR,kaveri_asn.json,record 39 line 1
+kaveri,SUP05,KV88039,S006,P03,2026-10-10,265,7609.44,INR,kaveri_asn.json,record 39 line 2
+kaveri,SUP05,KV88039,S032,P03,2026-10-10,238,12833.46,INR,kaveri_asn.json,record 39 line 3
+kaveri,SUP05,KV88040,S006,P02,2026-09-06,59,7609.44,INR,kaveri_asn.json,record 40 line 1
+kaveri,SUP05,KV88040,S005,P02,2026-09-06,87,2618.65,INR,kaveri_asn.json,record 40 line 2
+kaveri,SUP05,KV88041,S041,P03,2026-09-26,225,860.71,INR,kaveri_asn.json,record 41 line 1
+kaveri,SUP05,KV88041,S031,P03,2026-09-26,65,2846.07,INR,kaveri_asn.json,record 41 line 2
+kaveri,SUP05,KV88041,S032,P03,2026-09-26,116,12833.46,INR,kaveri_asn.json,record 41 line 3
+kaveri,SUP05,KV88042,S044,P02,2026-09-14,56,2372.14,INR,kaveri_asn.json,record 42 line 1
+kaveri,SUP05,KV88042,S031,P02,2026-09-14,147,2846.07,INR,kaveri_asn.json,record 42 line 2
+kaveri,SUP05,KV88042,S032,P02,2026-09-14,155,12833.46,INR,kaveri_asn.json,record 42 line 3
+kaveri,SUP05,KV88042,S025,P02,2026-09-14,57,1664.98,INR,kaveri_asn.json,record 42 line 4
+kaveri,SUP05,KV88043,S041,P03,2026-11-08,75,860.71,INR,kaveri_asn.json,record 43 line 1
+kaveri,SUP05,KV88044,S032,P03,2026-11-16,272,12833.46,INR,kaveri_asn.json,record 44 line 1
+kaveri,SUP05,KV88044,S044,P03,2026-11-16,290,2372.14,INR,kaveri_asn.json,record 44 line 2
+kaveri,SUP05,KV88045,S006,P03,2026-09-29,208,7609.44,INR,kaveri_asn.json,record 45 line 1
+kaveri,SUP05,KV88046,S031,P01,2026-10-12,163,2846.07,INR,kaveri_asn.json,record 46 line 1
+kaveri,SUP05,KV88046,S044,P01,2026-10-12,149,2372.14,INR,kaveri_asn.json,record 46 line 2
+kaveri,SUP05,KV88046,S032,P01,2026-10-12,210,12833.46,INR,kaveri_asn.json,record 46 line 3
+kaveri,SUP05,KV88047,S006,P02,2026-10-15,176,7609.44,INR,kaveri_asn.json,record 47 line 1
+kaveri,SUP05,KV88047,S041,P02,2026-10-15,238,860.71,INR,kaveri_asn.json,record 47 line 2
+kaveri,SUP05,KV88047,S032,P02,2026-10-15,167,12833.46,INR,kaveri_asn.json,record 47 line 3
+kaveri,SUP05,KV88047,S025,P02,2026-10-15,3,1664.98,INR,kaveri_asn.json,record 47 line 4
+kaveri,SUP05,KV88049,S041,P03,2026-10-25,68,860.71,INR,kaveri_asn.json,record 49 line 1
+kaveri,SUP05,KV88050,S002,P03,2026-10-19,246,1572.02,INR,kaveri_asn.json,record 50 line 1
+kaveri,SUP05,KV88051,S032,P01,2026-11-16,237,12833.46,INR,kaveri_asn.json,record 51 line 1
+kaveri,SUP05,KV88051,S025,P01,2026-11-16,12,1664.98,INR,kaveri_asn.json,record 51 line 2
+kaveri,SUP05,KV88052,S031,P03,2026-11-13,245,2846.07,INR,kaveri_asn.json,record 52 line 1
+kaveri,SUP05,KV88052,S032,P03,2026-11-13,249,12833.46,INR,kaveri_asn.json,record 52 line 2
+kaveri,SUP05,KV88052,S005,P03,2026-11-13,41,2618.65,INR,kaveri_asn.json,record 52 line 3
+kaveri,SUP05,KV88054,S025,P02,2026-11-11,264,1664.98,INR,kaveri_asn.json,record 54 line 1
+kaveri,SUP05,KV88054,S032,P02,2026-11-11,64,12833.46,INR,kaveri_asn.json,record 54 line 2
+kaveri,SUP05,KV88054,S041,P02,2026-11-11,268,860.71,INR,kaveri_asn.json,record 54 line 3
+kaveri,SUP05,KV88056,S002,P02,2026-10-07,199,1572.02,INR,kaveri_asn.json,record 56 line 1
+kaveri,SUP05,KV88057,S002,P02,2026-09-04,105,1572.02,INR,kaveri_asn.json,record 57 line 1
+kaveri,SUP05,KV88057,S031,P02,2026-09-04,252,2846.07,INR,kaveri_asn.json,record 57 line 2
+kaveri,SUP05,KV88058,S024,P02,2026-11-11,246,4248.77,INR,kaveri_asn.json,record 58 line 1
+kaveri,SUP05,KV88058,S041,P02,2026-11-11,286,860.71,INR,kaveri_asn.json,record 58 line 2
+kaveri,SUP05,KV88058,S002,P02,2026-11-11,159,1572.02,INR,kaveri_asn.json,record 58 line 3
+kaveri,SUP05,KV88059,S031,P03,2026-12-02,239,2846.07,INR,kaveri_asn.json,record 59 line 1
+kaveri,SUP05,KV88059,S025,P03,2026-12-02,142,1664.98,INR,kaveri_asn.json,record 59 line 2
+kaveri,SUP05,KV88060,S031,P03,2026-10-24,182,2846.07,INR,kaveri_asn.json,record 60 line 1

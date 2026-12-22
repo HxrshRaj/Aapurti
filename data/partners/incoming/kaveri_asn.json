@@ -1,0 +1,1319 @@
+{
+  "partner": "Kaveri Industrial (SYNTHETIC)",
+  "data": {
+    "shipments": [
+      {
+        "asn_id": "KV88001",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-10-19T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S032",
+            "qty": 83,
+            "unit_price": "12833.46"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88002",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-09-02T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S044",
+            "qty": 38,
+            "unit_price": "2372.14"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88003",
+        "ship_to": {},
+        "shipped_at": "2026-10-13T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S044",
+            "qty": 132,
+            "unit_price": "2372.14"
+          },
+          {
+            "sku": "S006",
+            "qty": 15,
+            "unit_price": "7609.44"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88004",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-12-07T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S025",
+            "qty": 250,
+            "unit_price": "1664.98"
+          },
+          {
+            "sku": "S005",
+            "qty": 135,
+            "unit_price": "2618.65"
+          },
+          {
+            "sku": "S041",
+            "qty": 133,
+            "unit_price": "860.71"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88005",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-12-09T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S025",
+            "qty": 74,
+            "unit_price": "1664.98"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88006",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-09-25T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S024",
+            "qty": 56,
+            "unit_price": "4248.77"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88007",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-12-03T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S044",
+            "qty": 59,
+            "unit_price": "abc"
+          },
+          {
+            "sku": "S002",
+            "qty": 242,
+            "unit_price": "1572.02"
+          },
+          {
+            "sku": "S031",
+            "qty": 299,
+            "unit_price": "2846.07"
+          },
+          {
+            "sku": "S005",
+            "qty": 266,
+            "unit_price": "2618.65"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88008",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-12-14T10:30:00Z",
+        "currency": "INR",
+        "lines": []
+      },
+      {
+        "asn_id": "KV88009",
+        "ship_to": {},
+        "shipped_at": "2026-10-31T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S032",
+            "qty": 293,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S006",
+            "qty": 78,
+            "unit_price": "7609.44"
+          },
+          {
+            "sku": "S041",
+            "qty": 260,
+            "unit_price": "860.71"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88010",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-10-27T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S006",
+            "qty": 75,
+            "unit_price": "7609.44"
+          },
+          {
+            "sku": "S032",
+            "qty": 152,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S044",
+            "qty": 162,
+            "unit_price": "2372.14"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88011",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-10-30T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S044",
+            "qty": 161,
+            "unit_price": "2372.14"
+          },
+          {
+            "sku": "S002",
+            "qty": 190,
+            "unit_price": "1572.02"
+          },
+          {
+            "sku": "S031",
+            "qty": 205,
+            "unit_price": "2846.07"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88012",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-10-01T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S041",
+            "qty": 120,
+            "unit_price": "860.71"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88013",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-09-20T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S002",
+            "qty": 212,
+            "unit_price": "1572.02"
+          },
+          {
+            "sku": "S041",
+            "qty": 185,
+            "unit_price": "860.71"
+          },
+          {
+            "sku": "S025",
+            "qty": 74,
+            "unit_price": "1664.98"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88014",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-11-25T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S041",
+            "qty": 79,
+            "unit_price": "860.71"
+          },
+          {
+            "sku": "S006",
+            "qty": 36,
+            "unit_price": "7609.44"
+          },
+          {
+            "sku": "S025",
+            "qty": 171,
+            "unit_price": "1664.98"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88015",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-09-19T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S024",
+            "qty": 4,
+            "unit_price": "4248.77"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88016",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-09-15T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S006",
+            "qty": 261,
+            "unit_price": "7609.44"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88017",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-11-04T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S002",
+            "qty": 11,
+            "unit_price": "1572.02"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88018",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-09-16T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S044",
+            "qty": 278,
+            "unit_price": "2372.14"
+          },
+          {
+            "sku": "S032",
+            "qty": 145,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S002",
+            "qty": 211,
+            "unit_price": "1572.02"
+          },
+          {
+            "sku": "S006",
+            "qty": 172,
+            "unit_price": "7609.44"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88019",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-12-10T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S031",
+            "qty": 23,
+            "unit_price": "2846.07"
+          },
+          {
+            "sku": "S041",
+            "qty": 98,
+            "unit_price": "860.71"
+          },
+          {
+            "sku": "S025",
+            "qty": 115,
+            "unit_price": "1664.98"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88020",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-11-27T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S032",
+            "qty": 222,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S044",
+            "qty": 24,
+            "unit_price": "2372.14"
+          },
+          {
+            "sku": "S025",
+            "qty": 111,
+            "unit_price": "1664.98"
+          },
+          {
+            "sku": "S041",
+            "qty": 278,
+            "unit_price": "860.71"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88021",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-09-26T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S005",
+            "qty": 59,
+            "unit_price": "2618.65"
+          },
+          {
+            "sku": "S006",
+            "qty": 46,
+            "unit_price": "7609.44"
+          },
+          {
+            "sku": "S031",
+            "qty": 57,
+            "unit_price": "2846.07"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88022",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-11-08T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S031",
+            "qty": 75,
+            "unit_price": "2846.07"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88023",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-12-01T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S005",
+            "qty": 287,
+            "unit_price": "2618.65"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88024",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-09-28T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S024",
+            "qty": 237,
+            "unit_price": "4248.77"
+          },
+          {
+            "sku": "S005",
+            "qty": 48,
+            "unit_price": "2618.65"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88025",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-11-21T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S002",
+            "qty": 199,
+            "unit_price": "1572.02"
+          },
+          {
+            "sku": "S031",
+            "qty": 33,
+            "unit_price": "2846.07"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88026",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-10-22T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S025",
+            "qty": 240,
+            "unit_price": "1664.98"
+          },
+          {
+            "sku": "S002",
+            "qty": 155,
+            "unit_price": "1572.02"
+          },
+          {
+            "sku": "S041",
+            "qty": 8,
+            "unit_price": "860.71"
+          },
+          {
+            "sku": "S024",
+            "qty": 16,
+            "unit_price": "4248.77"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88027",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-12-03T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S025",
+            "qty": 209,
+            "unit_price": "1664.98"
+          },
+          {
+            "sku": "S005",
+            "qty": 34,
+            "unit_price": "2618.65"
+          },
+          {
+            "sku": "S032",
+            "qty": 268,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S000",
+            "qty": 288,
+            "unit_price": "2846.07"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88028",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-09-04T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S006",
+            "qty": 143,
+            "unit_price": "7609.44"
+          },
+          {
+            "sku": "S025",
+            "qty": 248,
+            "unit_price": "1664.98"
+          },
+          {
+            "sku": "S000",
+            "qty": 216,
+            "unit_price": "2618.65"
+          },
+          {
+            "sku": "S024",
+            "qty": 234,
+            "unit_price": "abc"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88029",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-11-24T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S025",
+            "qty": 179,
+            "unit_price": "1664.98"
+          },
+          {
+            "sku": "S002",
+            "qty": 132,
+            "unit_price": "1572.02"
+          },
+          {
+            "sku": "S031",
+            "qty": 191,
+            "unit_price": "2846.07"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88030",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-10-05T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S005",
+            "qty": 39,
+            "unit_price": "2618.65"
+          },
+          {
+            "sku": "S031",
+            "qty": 128,
+            "unit_price": "2846.07"
+          },
+          {
+            "sku": "S025",
+            "qty": 56,
+            "unit_price": "1664.98"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88031",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-10-15T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S031",
+            "qty": 121,
+            "unit_price": "2846.07"
+          },
+          {
+            "sku": "S002",
+            "qty": 5,
+            "unit_price": "abc"
+          },
+          {
+            "sku": "S024",
+            "qty": 278,
+            "unit_price": "4248.77"
+          },
+          {
+            "sku": "S044",
+            "qty": 219,
+            "unit_price": "2372.14"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88032",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-10-29T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S032",
+            "qty": 175,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S041",
+            "qty": 193,
+            "unit_price": "860.71"
+          },
+          {
+            "sku": "S005",
+            "qty": 244,
+            "unit_price": "2618.65"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88033",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-12-14T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S044",
+            "qty": 221,
+            "unit_price": "2372.14"
+          },
+          {
+            "sku": "S025",
+            "qty": 286,
+            "unit_price": "1664.98"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88034",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-09-08T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S024",
+            "qty": 156,
+            "unit_price": "4248.77"
+          },
+          {
+            "sku": "S025",
+            "qty": 78,
+            "unit_price": "1664.98"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88035",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-11-25T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S005",
+            "qty": 193,
+            "unit_price": "2618.65"
+          },
+          {
+            "sku": "S006",
+            "qty": 204,
+            "unit_price": "7609.44"
+          },
+          {
+            "sku": "S041",
+            "qty": 90,
+            "unit_price": "860.71"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88036",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-09-10T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S005",
+            "qty": 156,
+            "unit_price": "2618.65"
+          },
+          {
+            "sku": "S000",
+            "qty": 223,
+            "unit_price": "1664.98"
+          },
+          {
+            "sku": "S044",
+            "qty": 170,
+            "unit_price": "2372.14"
+          },
+          {
+            "sku": "S024",
+            "qty": 273,
+            "unit_price": "4248.77"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88037",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-10-17T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S044",
+            "qty": 221,
+            "unit_price": "2372.14"
+          },
+          {
+            "sku": "S002",
+            "qty": 39,
+            "unit_price": "1572.02"
+          },
+          {
+            "sku": "S032",
+            "qty": 220,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S031",
+            "qty": 139,
+            "unit_price": "2846.07"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88038",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-11-09T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S041",
+            "qty": 158,
+            "unit_price": "860.71"
+          },
+          {
+            "sku": "S044",
+            "qty": 298,
+            "unit_price": "2372.14"
+          },
+          {
+            "sku": "S024",
+            "qty": 181,
+            "unit_price": "4248.77"
+          },
+          {
+            "sku": "S025",
+            "qty": 151,
+            "unit_price": "1664.98"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88039",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-10-10T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S041",
+            "qty": 17,
+            "unit_price": "860.71"
+          },
+          {
+            "sku": "S006",
+            "qty": 265,
+            "unit_price": "7609.44"
+          },
+          {
+            "sku": "S032",
+            "qty": 238,
+            "unit_price": "12833.46"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88040",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-09-06T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S006",
+            "qty": 59,
+            "unit_price": "7609.44"
+          },
+          {
+            "sku": "S005",
+            "qty": 87,
+            "unit_price": "2618.65"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88041",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-09-26T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S041",
+            "qty": 225,
+            "unit_price": "860.71"
+          },
+          {
+            "sku": "S031",
+            "qty": 65,
+            "unit_price": "2846.07"
+          },
+          {
+            "sku": "S032",
+            "qty": 116,
+            "unit_price": "12833.46"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88042",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-09-14T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S044",
+            "qty": 56,
+            "unit_price": "2372.14"
+          },
+          {
+            "sku": "S031",
+            "qty": 147,
+            "unit_price": "2846.07"
+          },
+          {
+            "sku": "S032",
+            "qty": 155,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S025",
+            "qty": 57,
+            "unit_price": "1664.98"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88043",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-11-08T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S041",
+            "qty": 75,
+            "unit_price": "860.71"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88044",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-11-16T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S032",
+            "qty": 272,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S044",
+            "qty": 290,
+            "unit_price": "2372.14"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88045",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-09-29T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S006",
+            "qty": 208,
+            "unit_price": "7609.44"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88046",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-10-12T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S031",
+            "qty": 163,
+            "unit_price": "2846.07"
+          },
+          {
+            "sku": "S044",
+            "qty": 149,
+            "unit_price": "2372.14"
+          },
+          {
+            "sku": "S032",
+            "qty": 210,
+            "unit_price": "12833.46"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88047",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-10-15T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S006",
+            "qty": 176,
+            "unit_price": "7609.44"
+          },
+          {
+            "sku": "S041",
+            "qty": 238,
+            "unit_price": "860.71"
+          },
+          {
+            "sku": "S032",
+            "qty": 167,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S025",
+            "qty": 3,
+            "unit_price": "1664.98"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88048",
+        "ship_to": {},
+        "shipped_at": "2026-12-11T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S031",
+            "qty": 43,
+            "unit_price": "2846.07"
+          },
+          {
+            "sku": "S006",
+            "qty": 237,
+            "unit_price": "7609.44"
+          },
+          {
+            "sku": "S002",
+            "qty": 105,
+            "unit_price": "1572.02"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88049",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-10-25T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S041",
+            "qty": 68,
+            "unit_price": "860.71"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88050",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-10-19T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S002",
+            "qty": 246,
+            "unit_price": "1572.02"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88051",
+        "ship_to": {
+          "plant": "P01"
+        },
+        "shipped_at": "2026-11-16T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S032",
+            "qty": 237,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S025",
+            "qty": 12,
+            "unit_price": "1664.98"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88052",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-11-13T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S031",
+            "qty": 245,
+            "unit_price": "2846.07"
+          },
+          {
+            "sku": "S032",
+            "qty": 249,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S005",
+            "qty": 41,
+            "unit_price": "2618.65"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88053",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-11-18T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S041",
+            "qty": "n/a",
+            "unit_price": "860.71"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88054",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-11-11T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S025",
+            "qty": 264,
+            "unit_price": "1664.98"
+          },
+          {
+            "sku": "S032",
+            "qty": 64,
+            "unit_price": "12833.46"
+          },
+          {
+            "sku": "S041",
+            "qty": 268,
+            "unit_price": "860.71"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88055",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-09-26T10:30:00Z",
+        "currency": "INR",
+        "lines": []
+      },
+      {
+        "asn_id": "KV88056",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-10-07T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S002",
+            "qty": 199,
+            "unit_price": "1572.02"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88057",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-09-04T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S002",
+            "qty": 105,
+            "unit_price": "1572.02"
+          },
+          {
+            "sku": "S031",
+            "qty": 252,
+            "unit_price": "2846.07"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88058",
+        "ship_to": {
+          "plant": "P02"
+        },
+        "shipped_at": "2026-11-11T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S024",
+            "qty": 246,
+            "unit_price": "4248.77"
+          },
+          {
+            "sku": "S041",
+            "qty": 286,
+            "unit_price": "860.71"
+          },
+          {
+            "sku": "S002",
+            "qty": 159,
+            "unit_price": "1572.02"
+          },
+          {
+            "sku": "S031",
+            "qty": 255,
+            "unit_price": "abc"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88059",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-12-02T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S031",
+            "qty": 239,
+            "unit_price": "2846.07"
+          },
+          {
+            "sku": "S025",
+            "qty": 142,
+            "unit_price": "1664.98"
+          }
+        ]
+      },
+      {
+        "asn_id": "KV88060",
+        "ship_to": {
+          "plant": "P03"
+        },
+        "shipped_at": "2026-10-24T10:30:00Z",
+        "currency": "INR",
+        "lines": [
+          {
+            "sku": "S031",
+            "qty": 182,
+            "unit_price": "2846.07"
+          },
+          {
+            "sku": "S005",
+            "qty": "n/a",
+            "unit_price": "2618.65"
+          }
+        ]
+      }
+    ]
+  }
+}

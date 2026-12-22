@@ -1,0 +1,522 @@
+[
+ {
+  "partner_id": "northwind",
+  "source_row": 8,
+  "reason": "date_in_future"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 28,
+  "reason": "date_in_future"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 42,
+  "reason": "malformed_row"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 45,
+  "reason": "duplicate"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 48,
+  "reason": "non_positive_quantity"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 56,
+  "reason": "unparseable_date"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 61,
+  "reason": "unknown_plant"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 68,
+  "reason": "date_in_future"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 78,
+  "reason": "unknown_plant"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 92,
+  "reason": "duplicate"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 95,
+  "reason": "date_in_future"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 99,
+  "reason": "malformed_row"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 109,
+  "reason": "unknown_currency"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 111,
+  "reason": "sku_not_supplied_by_partner"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 115,
+  "reason": "date_in_future"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 122,
+  "reason": "non_positive_quantity"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 131,
+  "reason": "non_positive_quantity"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 133,
+  "reason": "missing_sku_id"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 137,
+  "reason": "unknown_sku"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 138,
+  "reason": "unknown_currency"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 147,
+  "reason": "non_numeric_quantity"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 165,
+  "reason": "date_in_future"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 174,
+  "reason": "date_in_future"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 175,
+  "reason": "unknown_sku"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 177,
+  "reason": "sku_not_supplied_by_partner"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 180,
+  "reason": "sku_not_supplied_by_partner"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 188,
+  "reason": "missing_quantity"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 198,
+  "reason": "duplicate"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 210,
+  "reason": "non_positive_quantity"
+ },
+ {
+  "partner_id": "northwind",
+  "source_row": 218,
+  "reason": "missing_quantity"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 31,
+  "reason": "negative_price"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 34,
+  "reason": "unknown_plant"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 38,
+  "reason": "date_before_2020"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 66,
+  "reason": "date_before_2020"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 70,
+  "reason": "non_integer_quantity"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 73,
+  "reason": "non_integer_quantity"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 81,
+  "reason": "negative_price"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 93,
+  "reason": "non_numeric_price"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 106,
+  "reason": "unparseable_date"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 139,
+  "reason": "unparseable_date"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 140,
+  "reason": "unknown_currency"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 141,
+  "reason": "negative_price"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 145,
+  "reason": "non_integer_quantity"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 149,
+  "reason": "date_before_2020"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 153,
+  "reason": "unknown_currency"
+ },
+ {
+  "partner_id": "rheinwerk",
+  "source_row": 176,
+  "reason": "non_integer_quantity"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 5,
+  "reason": "unparseable_date"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 10,
+  "reason": "non_numeric_quantity"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 11,
+  "reason": "unknown_sku"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 20,
+  "reason": "non_numeric_quantity"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 38,
+  "reason": "missing_plant_id"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 46,
+  "reason": "malformed_row"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 50,
+  "reason": "malformed_row"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 62,
+  "reason": "malformed_row"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 72,
+  "reason": "missing_plant_id"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 79,
+  "reason": "unknown_sku"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 86,
+  "reason": "malformed_row"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 91,
+  "reason": "malformed_row"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 93,
+  "reason": "duplicate"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 94,
+  "reason": "missing_plant_id"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 95,
+  "reason": "sku_not_supplied_by_partner"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 123,
+  "reason": "sku_not_supplied_by_partner"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 124,
+  "reason": "unparseable_date"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 131,
+  "reason": "unparseable_date"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 150,
+  "reason": "sku_not_supplied_by_partner"
+ },
+ {
+  "partner_id": "bayline",
+  "source_row": 161,
+  "reason": "non_numeric_quantity"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 23,
+  "reason": "non_positive_quantity"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 30,
+  "reason": "non_positive_quantity"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 34,
+  "reason": "non_positive_quantity"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 41,
+  "reason": "missing_sku_id"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 43,
+  "reason": "duplicate"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 46,
+  "reason": "negative_price"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 51,
+  "reason": "non_numeric_quantity"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 53,
+  "reason": "missing_sku_id"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 62,
+  "reason": "unparseable_date"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 69,
+  "reason": "unknown_plant"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 71,
+  "reason": "unparseable_date"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 81,
+  "reason": "unparseable_date"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 88,
+  "reason": "duplicate"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 97,
+  "reason": "negative_price"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 108,
+  "reason": "missing_sku_id"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 114,
+  "reason": "duplicate"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 115,
+  "reason": "sku_not_supplied_by_partner"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 127,
+  "reason": "negative_price"
+ },
+ {
+  "partner_id": "deccan",
+  "source_row": 150,
+  "reason": "sku_not_supplied_by_partner"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 3 line 1",
+  "reason": "missing_plant_id"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 3 line 2",
+  "reason": "missing_plant_id"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 7 line 1",
+  "reason": "non_numeric_price"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 8 line 1",
+  "reason": "missing_sku_id"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 9 line 1",
+  "reason": "missing_plant_id"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 9 line 2",
+  "reason": "missing_plant_id"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 9 line 3",
+  "reason": "missing_plant_id"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 27 line 4",
+  "reason": "unknown_sku"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 28 line 3",
+  "reason": "unknown_sku"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 28 line 4",
+  "reason": "non_numeric_price"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 31 line 2",
+  "reason": "non_numeric_price"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 36 line 2",
+  "reason": "unknown_sku"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 48 line 1",
+  "reason": "missing_plant_id"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 48 line 2",
+  "reason": "missing_plant_id"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 48 line 3",
+  "reason": "missing_plant_id"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 53 line 1",
+  "reason": "non_numeric_quantity"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 55 line 1",
+  "reason": "missing_sku_id"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 58 line 4",
+  "reason": "non_numeric_price"
+ },
+ {
+  "partner_id": "kaveri",
+  "source_row": "record 60 line 2",
+  "reason": "non_numeric_quantity"
+ }
+]
